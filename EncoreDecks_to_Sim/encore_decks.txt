@@ -1,0 +1,24 @@
+I-No/Sol
+Characters 
+GGST/SX06-059	4	I-No: Crushing Power
+GGST/SX06-082	2	Faust: Nutty Doctor
+GGST/SX06-058	2	Axl: Time Manipulator
+GGST/SX06-091	4	Happy Chaos: Tome of Origin
+GGST/SX06-063	1	Baiken & Delilah: Together
+GGST/SX06-094	1	Happy Chaos: Restorer of Humanity
+GGST/SX06-T05	4	Sol: Bounty Hunter
+GGST/SX06-T15	4	Asuka: Gear Maker
+GGST/SX06-003	2	May: First Mate of Jellyfish Pirates
+GGST/SX06-011	4	Goldlewis: Coffin Wielder
+GGST/SX06-035	2	Millia: Impending Doom
+GGST/SX06-051	3	I-No: Time Travelling Musician
+GGST/SX06-055	2	Baiken: Samurai Slasher
+GGST/SX06-061	1	Sol: Prototype Gear
+GGST/SX06-069	2	Axl: Disaster Relief
+GGST/SX06-T04	2	Jack-O' & Aria: Between Existences
+Events 
+GGST/SX06-076	1	Removing the Corruption
+GGST/SX06-075	1	Outrage MK.II
+Climaxes 
+GGST/SX06-080	4	Freedom
+GGST/SX06-T11	4	Overdrive: Dragon Install
