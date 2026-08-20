@@ -3,7 +3,7 @@ from playwright.sync_api import sync_playwright
 import sys
 
 # WEISS SCHWARZ CONVERTOR FROM DECKLOG TO SIMULATOR LIST
-# To run, use "python Decklog_to_Sim_export/decklog_to_simu.py 43W6P" and replace with deck code
+# To run, use "python Weiss-Schwarz-Handy-Scripts\Decklog_to_Sim_export\decklog_to_simu.py 43W6P" and replace with deck code
 # Replace BASE_URL with https://decklog.bushiroad... for japanese and https://decklog-en.bushiroad... for english
 # Run the script and copy paste from decklist_sim.txt to your sim
 
@@ -28,14 +28,14 @@ def download_rendered_html(deck_code):
         print("Page chargée.")
 
         # Screenshot debug
-        page.screenshot(path="Decklog_to_Sim_export/debug.png")
+        page.screenshot(path="Weiss-Schwarz-Handy-Scripts/Decklog_to_Sim_export/debug.png")
         print("Screenshot sauvegardé : debug.png")
 
         # Récupération du HTML
         html = page.content()
 
         # Sauvegarde HTML debug
-        with open("Decklog_to_Sim_export/debug.html", "w", encoding="utf-8") as f:
+        with open("Weiss-Schwarz-Handy-Scripts/Decklog_to_Sim_export/debug.html", "w", encoding="utf-8") as f:
             f.write(html)
 
         print("HTML sauvegardé : debug.html")
@@ -45,7 +45,7 @@ def download_rendered_html(deck_code):
     return html
 
 
-def extract_decklist(html_content, output_path="Decklog_to_Sim_export/decklist_sim.txt"):
+def extract_decklist(html_content, output_path="Weiss-Schwarz-Handy-Scripts/Decklog_to_Sim_export/decklist_sim.txt"):
     soup = BeautifulSoup(html_content, "html.parser")
 
     output = []

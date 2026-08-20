@@ -1,0 +1,770 @@
+{
+    "W02": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "S01": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "W03": {
+        "slug": "zm",
+        "title": "ゼロの使い魔"
+    },
+    "S02": {
+        "slug": "dg",
+        "title": "魔界戦記ディスガイア"
+    },
+    "SE01": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "W05": {
+        "slug": "ls",
+        "title": "らき☆すた"
+    },
+    "W06": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "S05": {
+        "slug": "kf",
+        "title": "THE KING OF FIGHTERS"
+    },
+    "S06": {
+        "slug": "sb",
+        "title": "戦国BASARA"
+    },
+    "S07": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "S08": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "W08": {
+        "slug": "sh",
+        "title": "涼宮ハルヒの憂鬱"
+    },
+    "SE04": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "W11": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "S09": {
+        "slug": "ft",
+        "title": "FAIRY TAIL"
+    },
+    "SE05": {
+        "slug": "sb",
+        "title": "戦国BASARA"
+    },
+    "S10": {
+        "slug": "mb",
+        "title": "MELTY BLOOD"
+    },
+    "S12": {
+        "slug": "eva",
+        "title": "ヱヴァンゲリヲン新劇場版"
+    },
+    "S11": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "SE06": {
+        "slug": "brext1.0",
+        "title": "ブラック★ロックシューター Extra"
+    },
+    "WE09": {
+        "slug": "sh",
+        "title": "涼宮ハルヒの憂鬱"
+    },
+    "W14": {
+        "slug": "ss",
+        "title": "灼眼のシャナ"
+    },
+    "S14": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "SE08": {
+        "slug": "dg",
+        "title": "魔界戦記ディスガイア"
+    },
+    "W15": {
+        "slug": "rw",
+        "title": "Rewrite"
+    },
+    "WE10": {
+        "slug": "ab",
+        "title": "AngelBeats!&クドわふたー"
+    },
+    "SE09": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "S16": {
+        "slug": "gc",
+        "title": "ギルティクラウン"
+    },
+    "SE12": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "SE10": {
+        "slug": "ft",
+        "title": "FAIRY TAIL"
+    },
+    "SE11": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "WE11": {
+        "slug": "njext",
+        "title": "日常"
+    },
+    "W17": {
+        "slug": "magica",
+        "title": "魔法少女まどかマギカ"
+    },
+    "WE13": {
+        "slug": "zm",
+        "title": "ゼロの使い魔"
+    },
+    "W19": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "S21": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "S18": {
+        "slug": "aw",
+        "title": "アクセル・ワールド"
+    },
+    "W16": {
+        "slug": "robono",
+        "title": "ロボティクス・ノーツ"
+    },
+    "S19": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "WE14": {
+        "slug": "ab",
+        "title": "AngelBeats!&クドわふたー"
+    },
+    "WE15": {
+        "slug": "ss",
+        "title": "灼眼のシャナ"
+    },
+    "W20": {
+        "slug": "rw",
+        "title": "Rewrite"
+    },
+    "S20": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "W21": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "SE15": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "S22": {
+        "slug": "miku",
+        "title": "初音ミク -Project DIVA- f"
+    },
+    "W22": {
+        "slug": "vivid",
+        "title": "ビビッドレッド・オペレーション"
+    },
+    "W24": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "S23": {
+        "slug": "gargan",
+        "title": "翠星のガルガンティア"
+    },
+    "SE17": {
+        "slug": "dg",
+        "title": "魔界戦記ディスガイア"
+    },
+    "W29": {
+        "slug": "genei",
+        "title": "幻影ヲ駆ケル太陽"
+    },
+    "SE16": {
+        "slug": "ds2ext",
+        "title": "TVアニメ「デビルサバイバー2」 Extra"
+    },
+    "W27": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "SE19": {
+        "slug": "woo",
+        "title": "うーさーのその日暮らし"
+    },
+    "W28": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "S27": {
+        "slug": "kill",
+        "title": "キルラキル"
+    },
+    "S25": {
+        "slug": "kancolle",
+        "title": "艦隊これくしょん -艦これ-"
+    },
+    "W30": {
+        "slug": "nisekoi",
+        "title": "ニセコイ"
+    },
+    "S28": {
+        "slug": "shinchan",
+        "title": "クレヨンしんちゃん"
+    },
+    "S26": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "WE18": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "W31": {
+        "slug": "ab",
+        "title": "AngelBeats!&クドわふたー"
+    },
+    "WE19": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "S29": {
+        "slug": "miku",
+        "title": "初音ミク -Project DIVA- f"
+    },
+    "WE21": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "SE21": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "SE22": {
+        "slug": "gstext",
+        "title": "超爆裂異次元メンコバトル ギガントシューターつかさ Extra"
+    },
+    "SE23": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "S30": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "W33": {
+        "slug": "gf",
+        "title": "ガールフレンド（仮）"
+    },
+    "S32": {
+        "slug": "tf",
+        "title": "テラフォーマーズ"
+    },
+    "S31": {
+        "slug": "kancolle",
+        "title": "艦隊これくしょん -艦これ-"
+    },
+    "W34": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "S33": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "W35": {
+        "slug": "magica",
+        "title": "魔法少女まどかマギカ"
+    },
+    "W36": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "W38": {
+        "slug": "gf",
+        "title": "ガールフレンド（仮）"
+    },
+    "SE27": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "SE26": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "WE22": {
+        "slug": "nisekoi",
+        "title": "ニセコイ"
+    },
+    "S35": {
+        "slug": "aot",
+        "title": "進撃の巨人"
+    },
+    "W40": {
+        "slug": "charlotte1.0",
+        "title": "Charlotte"
+    },
+    "W41": {
+        "slug": "imc",
+        "title": "アイドルマスター シンデレラガールズ"
+    },
+    "W39": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "S37": {
+        "slug": "sgs",
+        "title": "スクールガールストライカーズ"
+    },
+    "WE25": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "SE28": {
+        "slug": "kancolle",
+        "title": "艦隊これくしょん -艦これ-"
+    },
+    "WE24": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "S38": {
+        "slug": "puyopuyo",
+        "title": "ぷよぷよ"
+    },
+    "W43": {
+        "slug": "imc",
+        "title": "アイドルマスター シンデレラガールズ"
+    },
+    "SP01": {
+        "slug": "gim",
+        "title": "学園アイドルマスター"
+    },
+    "SE29": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "S41": {
+        "slug": "oms",
+        "title": "おそ松さん"
+    },
+    "S42": {
+        "slug": "kancolle",
+        "title": "艦隊これくしょん -艦これ-"
+    },
+    "W44": {
+        "slug": "gochiusa",
+        "title": "ご注文はうさぎですか？？"
+    },
+    "S43": {
+        "slug": "aw",
+        "title": "アクセル・ワールド"
+    },
+    "S44": {
+        "slug": "kiznaiver",
+        "title": "キズナイーバー"
+    },
+    "W45": {
+        "slug": "lovelivess",
+        "title": "ラブライブ！サンシャイン!!"
+    },
+    "S45": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "SP03": {
+        "slug": "kill",
+        "title": "キルラキル"
+    },
+    "WE26": {
+        "slug": "gochiusa",
+        "title": "ご注文はうさぎですか？？"
+    },
+    "WP02": {
+        "slug": "sh",
+        "title": "涼宮ハルヒの憂鬱"
+    },
+    "S46": {
+        "slug": "rz",
+        "title": "Re：ゼロから始める異世界生活"
+    },
+    "W48": {
+        "slug": "rw",
+        "title": "Rewrite"
+    },
+    "S47": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "W49": {
+        "slug": "konosuba",
+        "title": "この素晴らしい世界に祝福を！"
+    },
+    "S48": {
+        "slug": "chain",
+        "title": "チェインクロニクル 〜ヘクセイタスの閃〜"
+    },
+    "W47": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "SJ01": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "WE27": {
+        "slug": "lovelivess",
+        "title": "ラブライブ！サンシャイン!!"
+    },
+    "S49": {
+        "slug": "starwars",
+        "title": "STAR WARS"
+    },
+    "W50": {
+        "slug": "vvs",
+        "title": "ViVid Strike!"
+    },
+    "W51": {
+        "slug": "kmn",
+        "title": "けものフレンズ"
+    },
+    "W52": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "S50": {
+        "slug": "aot",
+        "title": "進撃の巨人"
+    },
+    "S51": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "SE32": {
+        "slug": "miku",
+        "title": "初音ミク -Project DIVA- f"
+    },
+    "W54": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "W55": {
+        "slug": "konosuba2.0",
+        "title": "この素晴らしい世界に祝福を！"
+    },
+    "S52": {
+        "slug": "gurren",
+        "title": "天元突破グレンラガン"
+    },
+    "W56": {
+        "slug": "saekano",
+        "title": "冴えない彼女の育てかた"
+    },
+    "W57": {
+        "slug": "gochiusa",
+        "title": "ご注文はうさぎですか？？"
+    },
+    "WE30": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "W53": {
+        "slug": "lovelivess",
+        "title": "ラブライブ！サンシャイン!!"
+    },
+    "S53": {
+        "slug": "fapo",
+        "title": "Fate/Apocrypha"
+    },
+    "W59": {
+        "slug": "magica",
+        "title": "魔法少女まどかマギカ"
+    },
+    "S55": {
+        "slug": "rz",
+        "title": "Re：ゼロから始める異世界生活"
+    },
+    "S58": {
+        "slug": "ngl",
+        "title": "ノーゲーム・ノーライフ"
+    },
+    "WE31": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "W60": {
+        "slug": "smp",
+        "title": "Summer Pockets"
+    },
+    "S57": {
+        "slug": "darlifra",
+        "title": "ダーリン・イン・ザ・フランキス"
+    },
+    "S60": {
+        "slug": "stg",
+        "title": "STEINS;GATE"
+    },
+    "S54": {
+        "slug": "godzilla",
+        "title": "アニメーション映画『GODZILLA』TD+"
+    },
+    "S59": {
+        "slug": "ggo",
+        "title": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン"
+    },
+    "W61": {
+        "slug": "yys",
+        "title": "ゆらぎ荘の幽奈さん"
+    },
+    "S56": {
+        "slug": "rsl",
+        "title": "少女☆歌劇 レヴュースタァライト"
+    },
+    "S61": {
+        "slug": "ims",
+        "title": "アイドルマスター ミリオンライブ!"
+    },
+    "SE34": {
+        "slug": "tmh",
+        "title": "探偵オペラ ミルキィホームズ"
+    },
+    "S62": {
+        "slug": "ovl",
+        "title": "オーバーロード"
+    },
+    "W63": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "W62": {
+        "slug": "kadokawas",
+        "title": "角川スニーカー文庫"
+    },
+    "S63": {
+        "slug": "gbs",
+        "title": "ゴブリンスレイヤー"
+    },
+    "W64": {
+        "slug": "sby",
+        "title": "『青春ブタ野郎』シリーズ"
+    },
+    "W65": {
+        "slug": "fujimif",
+        "title": "富士見ファンタジア文庫"
+    },
+    "S65": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "S67": {
+        "slug": "kancolle",
+        "title": "艦隊これくしょん -艦これ-"
+    },
+    "W68": {
+        "slug": "lovelive",
+        "title": "ラブライブ！"
+    },
+    "W69": {
+        "slug": "lovelivess",
+        "title": "ラブライブ！サンシャイン!!"
+    },
+    "W70": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "W72": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "S66": {
+        "slug": "jj",
+        "title": "ジョジョの奇妙な冒険 黄金の風"
+    },
+    "W71": {
+        "slug": "saekano",
+        "title": "冴えない彼女の育てかた"
+    },
+    "S69": {
+        "slug": "rsl",
+        "title": "少女☆歌劇 レヴュースタァライト"
+    },
+    "S68": {
+        "slug": "rz",
+        "title": "Re：ゼロから始める異世界生活"
+    },
+    "S70": {
+        "slug": "tsk",
+        "title": "転生したらスライムだった件"
+    },
+    "W73": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "S71": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "W75": {
+        "slug": "konosubare",
+        "title": "この素晴らしい世界に祝福を！"
+    },
+    "S72": {
+        "slug": "gri",
+        "title": "グリザイアの果実"
+    },
+    "W77": {
+        "slug": "sby2.0",
+        "title": "『青春ブタ野郎』シリーズ"
+    },
+    "W76": {
+        "slug": "konosuba3.0",
+        "title": "この素晴らしい世界に祝福を！"
+    },
+    "S73": {
+        "slug": "skr",
+        "title": "新サクラ大戦"
+    },
+    "W78": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "S74": {
+        "slug": "lod",
+        "title": "ロストディケイド"
+    },
+    "W79": {
+        "slug": "dal",
+        "title": "デート・ア・ライブ"
+    },
+    "SE35": {
+        "slug": "rz",
+        "title": "Re：ゼロから始める異世界生活"
+    },
+    "W80": {
+        "slug": "magica",
+        "title": "魔法少女まどかマギカ"
+    },
+    "W83": {
+        "slug": "5hy",
+        "title": "五等分の花嫁"
+    },
+    "W82": {
+        "slug": "smp",
+        "title": "Summer Pockets"
+    },
+    "S78": {
+        "slug": "bfr",
+        "title": "痛いのは嫌なので防御力に極振りしたいと思います。"
+    },
+    "S79": {
+        "slug": "kgl",
+        "title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～"
+    },
+    "W84": {
+        "slug": "prd",
+        "title": "アニメ プリンセスコネクト！Re:Dive"
+    },
+    "W86": {
+        "slug": "knk",
+        "title": "彼女、お借りします"
+    },
+    "S80": {
+        "slug": "sao",
+        "title": "ソードアート・オンライン"
+    },
+    "WE32": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "S82": {
+        "slug": "tsk",
+        "title": "転生したらスライムだった件"
+    },
+    "W85": {
+        "slug": "lovelivenj2.0",
+        "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会"
+    },
+    "WE33": {
+        "slug": "dal",
+        "title": "デート・ア・ライブ"
+    },
+    "W87": {
+        "slug": "dbg",
+        "title": "神様になった日"
+    },
+    "W89": {
+        "slug": "symphogear",
+        "title": "戦姫絶唱シンフォギア"
+    },
+    "WE35": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "WE34": {
+        "slug": "bd",
+        "title": "BanG Dream!"
+    },
+    "W88": {
+        "slug": "gochiusa",
+        "title": "ご注文はうさぎですか？？"
+    },
+    "S83": {
+        "slug": "mti",
+        "title": "無職転生 ～異世界行ったら本気だす～"
+    },
+    "SC01": {
+        "slug": "p3",
+        "title": "ペルソナ3"
+    },
+    "S84": {
+        "slug": "gri",
+        "title": "グリザイアの果実"
+    },
+    "W90": {
+        "slug": "5hy",
+        "title": "五等分の花嫁"
+    },
+    "W91": {
+        "slug": "hol2.0",
+        "title": "ホロライブプロダクション Vol.2"
+    },
+    "WC02": {
+        "slug": "lb",
+        "title": "リトルバスターズ!"
+    },
+    "S85": {
+        "slug": "wtr",
+        "title": "ワールドトリガー"
+    },
+    "": {
+        "slug": "btr",
+        "title": "ぼっち・ざ・ろっく！"
+    },
+    "W92": {
+        "slug": "lovelivesp",
+        "title": "ラブライブ！スーパースター!!"
+    }
+}

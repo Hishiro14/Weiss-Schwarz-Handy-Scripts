@@ -3,21 +3,23 @@ from bs4 import BeautifulSoup
 from collections import Counter
 import csv
 import re
+import json
 from pathlib import Path
 
 # WEISS SCHWARZ YUYUTEI DECK PRICER
 # To run, copy paste a list from the simulator to decklist_to_price
 # Replace the YUYUTEI_URL with the one for yours series
-# Then run the script, and import the deck_prices.csv to a soft that can read it (ex google sheets) 
-# Potential future improvement : have the system determine the yuyutei url base on the series' code in the decklist
+# Then run the script, and import the deck_prices.csv to a software that can read it (ex google sheets) 
 
 # ============================================
 # CONFIG
 # ============================================
 
-YUYUTEI_URL = "https://yuyu-tei.jp/sell/ws/s/oms"
-DECKLIST_FILE = "Deck_Pricer_YYT\decklist_to_price.txt"
-OUTPUT_CSV = "Deck_Pricer_YYT\deck_prices.csv"
+BASE_URL = "https://yuyu-tei.jp/sell/ws/s/"
+
+SET_MAPPING_FILE = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\set_mapping.json"
+DECKLIST_FILE = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\decklist_to_price.txt"
+OUTPUT_CSV = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\deck_prices.csv"
 
 # ============================================
 # HELPERS
@@ -52,7 +54,7 @@ def load_decklist(filepath):
 # SCRAPER
 # ============================================
 
-def fetch_price_map(url):
+def fetch_price_map(slug):
     """
     Scrape Yuyutei set page and build:
     
@@ -63,6 +65,8 @@ def fetch_price_map(url):
         }
     }
     """
+
+    url = BASE_URL + slug
 
     headers = {
         "User-Agent": (
@@ -133,6 +137,39 @@ def fetch_price_map(url):
 
     return price_map
 
+
+# ============================================
+# MAPPING AND EXTRACT
+# ============================================
+
+def load_set_mapping(filepath):
+    """
+    Load the set -> slug mapping.
+    """
+
+    with open(filepath, "r", encoding="utf-8") as f:
+        return json.load(f)
+
+
+def extract_set_codes(deck_counter):
+    """
+    Extract all unique set codes from the deck.
+
+    Example:
+    OMS/S41-026 -> S41
+    SBY/W77-003 -> W77
+    """
+
+    set_codes = set()
+
+    for card_code in deck_counter.keys():
+
+        match = re.search(r"/([WS]\d+)-", card_code)
+
+        if match:
+            set_codes.add(match.group(1))
+
+    return sorted(set_codes)
 
 # ============================================
 # EXPORT
@@ -234,10 +271,42 @@ def main():
     # ----------------------------------------
 
     print("Fetching prices from Yuyutei...")
-    price_map = fetch_price_map(YUYUTEI_URL)
+    print("Loading set mapping...")
+    set_mapping = load_set_mapping(SET_MAPPING_FILE)
 
-    print(f"Fetched {len(price_map)} card prices")
+    set_codes = extract_set_codes(deck_counter)
+
+    print(f"Detected expansions: {', '.join(set_codes)}")
     print()
+
+    price_map = {}
+
+    for set_code in set_codes:
+
+        if set_code not in set_mapping:
+
+            print(f"[ERROR] Unknown set: {set_code}")
+            continue
+
+        slug = set_mapping[set_code]["slug"]
+
+        print(f"Fetching {set_code} ({slug})...")
+
+        try:
+
+            current_prices = fetch_price_map(slug)
+
+            # Merge into global price map
+            price_map.update(current_prices)
+
+            print(f"  -> {len(current_prices)} cards")
+
+        except Exception as e:
+
+            print(f"  -> ERROR: {e}")
+
+    print()
+    print(f"Fetched {len(price_map)} unique card prices.")
 
     # ----------------------------------------
     # Export
