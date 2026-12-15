@@ -1,0 +1,182 @@
+<ul class="products__lists">
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/azl_bp/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162736/azl_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							アズールレーン							</p>
+													<p class="products__salesdate">発売日：2022年12月23日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/azl_td4/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162738/azl_td4_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">トライアルデッキ</li>
+																</ul>
+														<p class="products__name">
+							アズールレーン ver.鉄血							</p>
+													<p class="products__salesdate">発売日：2022年12月16日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/azl_td1/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162746/azl_td1_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">トライアルデッキ</li>
+																</ul>
+														<p class="products__name">
+							アズールレーン ver.ユニオン							</p>
+													<p class="products__salesdate">発売日：2022年12月16日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/azl_td3/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162740/azl_td3_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">トライアルデッキ</li>
+																</ul>
+														<p class="products__name">
+							アズールレーン ver.重桜							</p>
+													<p class="products__salesdate">発売日：2022年12月16日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/azl_td2/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162743/azl_td2_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">トライアルデッキ</li>
+																</ul>
+														<p class="products__name">
+							アズールレーン ver.ロイヤル							</p>
+													<p class="products__salesdate">発売日：2022年12月16日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/key_bp2/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162748/key2_bp_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							Key all-star							</p>
+													<p class="products__salesdate">発売日：2022年12月9日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/anime_sao_10th_bp/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162753/bp_anime_sao_10th_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							アニメ ソードアート・オンライン 10th Anniversary							</p>
+													<p class="products__salesdate">発売日：2022年11月18日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/ovl_bp2/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162755/E382AAE38390E383AD_E38394E383ADE7BDAEE68F9BE794A8.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							オーバーロード Vol.2							</p>
+													<p class="products__salesdate">発売日：2022年11月4日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/pxr_bp/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162819/PIXAR_E7B584E7AB8BBOX_400C397400.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							PIXAR CHARACTERS							</p>
+													<p class="products__salesdate">発売日：2022年10月21日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/bprsl_movie/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162800/bprsl_movie_.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							「劇場版 少女☆歌劇 レヴュースタァライト」							</p>
+													<p class="products__salesdate">発売日：2022年10月14日（金）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/pb_ll/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162803/pb_ll_box.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">プレミアムブースター</li>
+																</ul>
+														<p class="products__name">
+							ラブライブ！スクフェスシリーズ感謝祭 2022							</p>
+													<p class="products__salesdate">発売日：2022年9月24日（土）</p>
+												</a>
+					</li>
+									<li class="products__item">
+						<a href="https://ws-tcg.com/products/sw_cb/" class="products__link">
+							<div class="products__thumb">
+								<div class="products__thumbin">
+																	<div class="products__thumbImg"><img src="https://ws-tcg.com/wordpress/wp-content/uploads/2026/03/11162806/SW_BOX_cb.png" alt=""></div>
+								</div>
+							</div>
+																						<ul class="products__catLists">
+																	<li class="products__catItem">ブースターパック</li>
+																</ul>
+														<p class="products__name">
+							カムバックブースター / STAR WARS							</p>
+													<p class="products__salesdate">発売日：2022年9月23日（金）</p>
+												</a>
+					</li>
+								</ul>
