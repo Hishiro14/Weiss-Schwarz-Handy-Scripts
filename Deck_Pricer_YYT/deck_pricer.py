@@ -6,10 +6,15 @@ import re
 import json
 from pathlib import Path
 
+from openpyxl import Workbook
+from openpyxl.styles import Font
+
 # WEISS SCHWARZ YUYUTEI DECK PRICER
 # To run, copy paste a list from the simulator to decklist_to_price
-# Replace the YUYUTEI_URL with the one for yours series
-# Then run the script, and import the deck_prices.csv to a software that can read it (ex google sheets) 
+# The Yuyutei pages are found with set_mapping.json (made by Set_Parser/generate_mapping.py)
+# Then run the script, and open deck_prices.xlsx in Excel or Google Sheets (card names are links to Yuyutei)
+# deck_prices.csv has the same content, without the links
+# Dependencies: pip install requests beautifulsoup4 openpyxl
 
 # ============================================
 # CONFIG
@@ -17,9 +22,12 @@ from pathlib import Path
 
 BASE_URL = "https://yuyu-tei.jp/sell/ws/s/"
 
-SET_MAPPING_FILE = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\set_mapping.json"
-DECKLIST_FILE = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\decklist_to_price.txt"
-OUTPUT_CSV = "Weiss-Schwarz-Handy-Scripts\Deck_Pricer_YYT\deck_prices.csv"
+# The files are next to this script, wherever it is launched from
+FOLDER = Path(__file__).resolve().parent
+SET_MAPPING_FILE = FOLDER / "set_mapping.json"
+DECKLIST_FILE = FOLDER / "decklist_to_price.txt"
+OUTPUT_CSV = FOLDER / "deck_prices.csv"
+OUTPUT_XLSX = FOLDER / "deck_prices.xlsx"
 
 # ============================================
 # HELPERS
@@ -61,6 +69,8 @@ def fetch_price_map(slug):
     {
         "ZLS/W93-014": {
             "name": "Card Name",
+            "rarity": "RR",
+            "url": "https://yuyu-tei.jp/sell/ws/card/zls/10014",
             "price": 80
         }
     }
@@ -76,7 +86,7 @@ def fetch_price_map(slug):
         )
     }
 
-    response = requests.get(url, headers=headers)
+    response = requests.get(url, headers=headers, timeout=60)
 
     response.raise_for_status()
 
@@ -95,7 +105,7 @@ def fetch_price_map(slug):
 
         code_tag = block.find(
             "span",
-            string=re.compile(r"[A-Z0-9]+\/[A-Z0-9\-]+")
+            string=re.compile(r"[A-Za-z0-9]+\/[A-Z0-9\-]+")
         )
 
         if not code_tag:
@@ -116,6 +126,18 @@ def fetch_price_map(slug):
         )
 
         # ----------------------------------------
+        # RARITY AND LINK
+        # ----------------------------------------
+
+        # The image description is "<card code> <rarity> <card name>"
+        image_tag = block.find("img", class_="card")
+        description = image_tag.get("alt", "").split() if image_tag else []
+        rarity = description[1] if len(description) > 1 else ""
+
+        link_tag = block.find("a", href=re.compile(r"/sell/ws/card/"))
+        card_url = link_tag["href"] if link_tag else ""
+
+        # ----------------------------------------
         # PRICE
         # ----------------------------------------
 
@@ -130,8 +152,15 @@ def fetch_price_map(slug):
         # STORE
         # ----------------------------------------
 
+        # Extra boosters list each card twice, normal and foil (ホロ), under
+        # the same code: keep the cheapest
+        if card_code in price_map and price_map[card_code]["price"] <= price:
+            continue
+
         price_map[card_code] = {
             "name": card_name,
+            "rarity": rarity,
+            "url": card_url,
             "price": price
         }
 
@@ -144,7 +173,7 @@ def fetch_price_map(slug):
 
 def load_set_mapping(filepath):
     """
-    Load the set -> slug mapping.
+    Load the set -> Yuyutei pages mapping.
     """
 
     with open(filepath, "r", encoding="utf-8") as f:
@@ -158,13 +187,14 @@ def extract_set_codes(deck_counter):
     Example:
     OMS/S41-026 -> S41
     SBY/W77-003 -> W77
+    PI/SE36-01  -> SE36
     """
 
     set_codes = set()
 
     for card_code in deck_counter.keys():
 
-        match = re.search(r"/([WS]\d+)-", card_code)
+        match = re.search(r"/([A-Z]+\d+)-", card_code)
 
         if match:
             set_codes.add(match.group(1))
@@ -189,6 +219,7 @@ def export_csv(deck_counter, price_map, output_file):
         writer.writerow([
             "Card Code",
             "Card Name",
+            "Rarity",
             "Quantity",
             "Unit Price (JPY)",
             "Subtotal (JPY)"
@@ -203,6 +234,7 @@ def export_csv(deck_counter, price_map, output_file):
                 writer.writerow([
                     card_code,
                     "NOT FOUND",
+                    "",
                     quantity,
                     "",
                     ""
@@ -220,6 +252,7 @@ def export_csv(deck_counter, price_map, output_file):
             writer.writerow([
                 card_code,
                 card_data["name"],
+                card_data["rarity"],
                 quantity,
                 unit_price,
                 subtotal
@@ -233,11 +266,69 @@ def export_csv(deck_counter, price_map, output_file):
             "",
             "",
             "",
+            "",
             "TOTAL",
             total_deck_price
         ])
 
     return total_deck_price
+
+
+def export_xlsx(deck_counter, price_map, total, output_file):
+    """
+    Export deck valuation to Excel, with links on the card names.
+
+    These are real links, not HYPERLINK formulas: formulas depend on the
+    language of Excel / Google Sheets.
+    """
+
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = "Deck prices"
+
+    sheet.append([
+        "Card Code",
+        "Card Name",
+        "Rarity",
+        "Quantity",
+        "Unit Price (JPY)",
+        "Subtotal (JPY)"
+    ])
+
+    for card_code, quantity in sorted(deck_counter.items()):
+
+        if card_code not in price_map:
+            sheet.append([card_code, "NOT FOUND", None, quantity])
+            continue
+
+        card_data = price_map[card_code]
+
+        sheet.append([
+            card_code,
+            card_data["name"],
+            card_data["rarity"],
+            quantity,
+            card_data["price"],
+            card_data["price"] * quantity
+        ])
+
+        if card_data["url"]:
+            name_cell = sheet.cell(sheet.max_row, 2)
+            name_cell.hyperlink = card_data["url"]
+            name_cell.font = Font(color="0563C1", underline="single")
+
+    sheet.append([])
+    sheet.append([None, None, None, None, "TOTAL", total])
+
+    for cell in sheet[1] + sheet[sheet.max_row]:
+        cell.font = Font(bold=True)
+
+    for column, width in zip("ABCDEF", (16, 50, 8, 10, 16, 16)):
+        sheet.column_dimensions[column].width = width
+
+    sheet.freeze_panes = "A2"
+
+    workbook.save(output_file)
 
 
 # ============================================
@@ -280,6 +371,7 @@ def main():
     print()
 
     price_map = {}
+    fetched = set()
 
     for set_code in set_codes:
 
@@ -288,22 +380,31 @@ def main():
             print(f"[ERROR] Unknown set: {set_code}")
             continue
 
-        slug = set_mapping[set_code]["slug"]
+        set_cards = [c for c in deck_counter if f"/{set_code}-" in c]
 
-        print(f"Fetching {set_code} ({slug})...")
+        # A set can be split over several pages (booster, trial deck...)
+        for slug in set_mapping[set_code]["slugs"]:
 
-        try:
+            if slug in fetched or all(c in price_map for c in set_cards):
+                continue
 
-            current_prices = fetch_price_map(slug)
+            fetched.add(slug)
 
-            # Merge into global price map
-            price_map.update(current_prices)
+            print(f"Fetching {set_code} ({slug})...")
 
-            print(f"  -> {len(current_prices)} cards")
+            try:
 
-        except Exception as e:
+                current_prices = fetch_price_map(slug)
 
-            print(f"  -> ERROR: {e}")
+                # Merge into global price map
+                for card_code, card_data in current_prices.items():
+                    price_map.setdefault(card_code, card_data)
+
+                print(f"  -> {len(current_prices)} cards")
+
+            except Exception as e:
+
+                print(f"  -> ERROR: {e}")
 
     print()
     print(f"Fetched {len(price_map)} unique card prices.")
@@ -312,18 +413,33 @@ def main():
     # Export
     # ----------------------------------------
 
-    print("Generating CSV...")
+    print("Generating CSV and Excel files...")
 
-    total = export_csv(
-        deck_counter,
-        price_map,
-        OUTPUT_CSV
-    )
+    try:
+
+        total = export_csv(
+            deck_counter,
+            price_map,
+            OUTPUT_CSV
+        )
+
+        export_xlsx(
+            deck_counter,
+            price_map,
+            total,
+            OUTPUT_XLSX
+        )
+
+    except PermissionError as e:
+
+        print(f"[ERROR] Close this file, then run again: {e.filename}")
+        return
 
     print()
     print("====================================")
     print(f"Deck Total: ¥{total:,}")
     print(f"CSV exported: {OUTPUT_CSV}")
+    print(f"Excel exported: {OUTPUT_XLSX}")
     print("====================================")
 
 

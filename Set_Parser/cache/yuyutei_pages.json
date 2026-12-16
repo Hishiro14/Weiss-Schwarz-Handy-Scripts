@@ -1,0 +1,2500 @@
+{
+ "dc": {
+  "title": "D.C./D.C.II",
+  "codes": {
+   "W01": 149,
+   "WE01": 7,
+   "WE02": 8
+  }
+ },
+ "dcext1.0": {
+  "title": "D.C./D.C.II Extra",
+  "codes": {
+   "W01": 36
+  }
+ },
+ "dcext2.0": {
+  "title": "D.C.II P.C. Extra",
+  "codes": {
+   "WE02": 39
+  }
+ },
+ "dcchronicle": {
+  "title": "ヴァイスシュヴァルツクロニクル D.C./D.C.II",
+  "codes": {
+   "WC01": 158,
+   "WCE02": 21
+  }
+ },
+ "dcpc": {
+  "title": "D.C./D.C.II プラスコミュニケーション",
+  "codes": {
+   "W09": 145
+  }
+ },
+ "dcext3.0": {
+  "title": "D.C./D.C.II プラスコミュニケーション Extra",
+  "codes": {
+   "WE08": 111
+  }
+ },
+ "dc3": {
+  "title": "D.C.III",
+  "codes": {
+   "W18": 170
+  }
+ },
+ "animedcext1.0": {
+  "title": "アニメ「D.C.III〜ダ・カーポIII〜」 Extra",
+  "codes": {
+   "WE16": 79
+  }
+ },
+ "dc10th": {
+  "title": "D.C. 10thアニバーサリーミックス",
+  "codes": {
+   "W23": 171
+  }
+ },
+ "dcsakuraext": {
+  "title": "D.C. サクラサクパック Extra",
+  "codes": {
+   "WE20": 66
+  }
+ },
+ "dsdc": {
+  "title": "「D.S. -Dal Segno-」＆「D.C.III With You 〜ダ・カーポIII〜 ウィズユー」",
+  "codes": {
+   "W46": 154
+  }
+ },
+ "dcvslbdc": {
+  "title": "ダ・カーポ vs リトルバスターズ!【DC】 Extra",
+  "codes": {
+   "WE30": 67
+  }
+ },
+ "dc20th": {
+  "title": "サーカス 20th Anniversary",
+  "codes": {
+   "W81": 195
+  }
+ },
+ "dc3stageext": {
+  "title": "ポートレートブースター 舞台「D.C.III ～ダ・カーポIII～君と旅する時の魔法」",
+  "codes": {
+   "WE36": 75
+  }
+ },
+ "dc20thext": {
+  "title": "D.C. ～ダ・カーポ～ 20th Anniversary",
+  "codes": {
+   "WE40": 130
+  }
+ },
+ "dcretune": {
+  "title": "D.C. Re:tune ～ダ・カーポ～ リチューン",
+  "codes": {
+   "W128": 235
+  }
+ },
+ "lb": {
+  "title": "リトルバスターズ!",
+  "codes": {
+   "W02": 152
+  }
+ },
+ "lbext1.0": {
+  "title": "リトルバスターズ!エクスタシー Extra",
+  "codes": {
+   "W02": 36
+  }
+ },
+ "lbchronicle": {
+  "title": "ヴァイスシュヴァルツクロニクル リトルバスターズ！",
+  "codes": {
+   "WC02": 154
+  }
+ },
+ "lbe": {
+  "title": "リトルバスターズ!エクスタシー",
+  "codes": {
+   "W06": 147
+  }
+ },
+ "animelb": {
+  "title": "アニメ リトルバスターズ!",
+  "codes": {
+   "W21": 154
+  }
+ },
+ "animelbrext": {
+  "title": "アニメ リトルバスターズ! Refrain Extra",
+  "codes": {
+   "WE18": 107
+  }
+ },
+ "lbcmext": {
+  "title": "リトルバスターズ！ カードミッション Extra",
+  "codes": {
+   "WE21": 71
+  }
+ },
+ "dcvslblb": {
+  "title": "ダ・カーポ vs リトルバスターズ!【LB】 Extra",
+  "codes": {
+   "WE30": 67
+  }
+ },
+ "ab": {
+  "title": "AngelBeats!&クドわふたー",
+  "codes": {
+   "W11": 157
+  }
+ },
+ "abre": {
+  "title": "Angel Beats! Re: Edit",
+  "codes": {
+   "W31": 198
+  }
+ },
+ "abext": {
+  "title": "AngelBeats! vol1 Extra",
+  "codes": {
+   "WE10": 79
+  }
+ },
+ "abext2.0": {
+  "title": "AngelBeats! vol2 Extra",
+  "codes": {
+   "WE14": 76
+  }
+ },
+ "zm": {
+  "title": "ゼロの使い魔",
+  "codes": {
+   "W03": 148
+  }
+ },
+ "zmf": {
+  "title": "ゼロの使い魔F",
+  "codes": {
+   "WE13": 19
+  }
+ },
+ "zmfext": {
+  "title": "ゼロの使い魔F Extra",
+  "codes": {
+   "WE13": 97
+  }
+ },
+ "ns": {
+  "title": "リリカルなのはStrikerS",
+  "codes": {
+   "W04": 148
+  }
+ },
+ "nsm": {
+  "title": "リリカルなのは The MOVIE 1st Extra",
+  "codes": {
+   "WE06": 62
+  }
+ },
+ "nsa": {
+  "title": "リリカルなのは A’s",
+  "codes": {
+   "W12": 173
+  }
+ },
+ "nsm2": {
+  "title": "リリカルなのは The MOVIE 2nd A’s",
+  "codes": {
+   "W25": 113
+  }
+ },
+ "nsm1m2": {
+  "title": "リリカルなのは The MOVIE 1st＆2nd A’s",
+  "codes": {
+   "W32": 150
+  }
+ },
+ "nsr": {
+  "title": "魔法少女リリカルなのは Reflection",
+  "codes": {
+   "W58": 137
+  }
+ },
+ "nsd": {
+  "title": "魔法少女リリカルなのは Detonation",
+  "codes": {
+   "W67": 145
+  }
+ },
+ "nspb": {
+  "title": "プレミアムブースター 魔法少女リリカルなのは 20th Anniversary",
+  "codes": {
+   "WE48": 147
+  }
+ },
+ "vvs": {
+  "title": "ViVid Strike!",
+  "codes": {
+   "W50": 154
+  }
+ },
+ "ls": {
+  "title": "らき☆すた",
+  "codes": {
+   "W05": 160
+  }
+ },
+ "skext1.0": {
+  "title": "宇宙をかける少女 Vol.1 Extra",
+  "codes": {
+   "WE03": 19
+  }
+ },
+ "mhext1.0": {
+  "title": "舞-HiME＆舞-乙HiME Vol1 Extra",
+  "codes": {
+   "WE03": 26
+  }
+ },
+ "skext2.0": {
+  "title": "宇宙をかける少女 Vol.2 Extra",
+  "codes": {
+   "WE05": 31
+  }
+ },
+ "mhext2.0": {
+  "title": "舞-HiME＆舞-乙HiME Vol2 Extra",
+  "codes": {
+   "WE05": 32
+  }
+ },
+ "pr": {
+  "title": "Phantom",
+  "codes": {
+   "W07": 149
+  }
+ },
+ "sh": {
+  "title": "涼宮ハルヒの憂鬱",
+  "codes": {
+   "W08": 149
+  }
+ },
+ "shext": {
+  "title": "涼宮ハルヒの憂鬱 Extra",
+  "codes": {
+   "WE09": 75
+  }
+ },
+ "shpset": {
+  "title": "パワーアップセット 涼宮ハルヒの憂鬱",
+  "codes": {
+   "WP02": 18
+  }
+ },
+ "ir": {
+  "title": "禁書目録＆超電磁砲",
+  "codes": {
+   "W10": 149
+  }
+ },
+ "ir2.0": {
+  "title": "禁書目録II＆超電磁砲",
+  "codes": {
+   "W13": 157
+  }
+ },
+ "irs": {
+  "title": "とある科学の超電磁砲S",
+  "codes": {
+   "W26": 134
+  }
+ },
+ "irspset": {
+  "title": "パワーアップセット とある科学の超電磁砲S",
+  "codes": {
+   "WP03": 18
+  }
+ },
+ "ss": {
+  "title": "灼眼のシャナ",
+  "codes": {
+   "W14": 146
+  }
+ },
+ "ssext": {
+  "title": "灼眼のシャナ Extra",
+  "codes": {
+   "WE15": 78
+  }
+ },
+ "sspb": {
+  "title": "プレミアムブースター 灼眼のシャナ",
+  "codes": {
+   "WE41": 131
+  }
+ },
+ "clext1.0": {
+  "title": "CLANNAD Vol1 Extra",
+  "codes": {
+   "WE01": 58
+  }
+ },
+ "clext2.0": {
+  "title": "CLANNAD Vol2 Extra",
+  "codes": {
+   "WE04": 38
+  }
+ },
+ "clext3.0": {
+  "title": "CLANNAD Vol3 Extra",
+  "codes": {
+   "WE07": 108
+  }
+ },
+ "clpset": {
+  "title": "パワーアップセット CLANNAD",
+  "codes": {
+   "WP01": 18
+  }
+ },
+ "rw": {
+  "title": "Rewrite",
+  "codes": {
+   "W15": 165
+  }
+ },
+ "rwhf": {
+  "title": "Rewrite Harvest festa!",
+  "codes": {
+   "W20": 118
+  }
+ },
+ "rwanime": {
+  "title": "TVアニメ「Rewrite」",
+  "codes": {
+   "W48": 138
+  }
+ },
+ "njext": {
+  "title": "日常",
+  "codes": {
+   "WE11": 91
+  }
+ },
+ "ddext1.0": {
+  "title": "DOG DAYS Extra",
+  "codes": {
+   "WE12": 86
+  }
+ },
+ "ddext2.0": {
+  "title": "DOG DAYS’Extra",
+  "codes": {
+   "WE17": 95
+  }
+ },
+ "ddext3.0": {
+  "title": "DOG DAYS”Extra",
+  "codes": {
+   "WE23": 106
+  }
+ },
+ "magica": {
+  "title": "魔法少女まどかマギカ",
+  "codes": {
+   "W17": 156
+  }
+ },
+ "magicamv": {
+  "title": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+  "codes": {
+   "W35": 132
+  }
+ },
+ "magicamagireco": {
+  "title": "マギアレコード 魔法少女まどか☆マギカ外伝",
+  "codes": {
+   "W59": 157
+  }
+ },
+ "magicamagireco2.0": {
+  "title": "TVアニメ「マギアレコード 魔法少女まどか☆マギカ外伝」",
+  "codes": {
+   "W80": 166
+  }
+ },
+ "symphogear": {
+  "title": "戦姫絶唱シンフォギア",
+  "codes": {
+   "W19": 145
+  }
+ },
+ "symphogearg": {
+  "title": "戦姫絶唱シンフォギアG",
+  "codes": {
+   "W27": 133
+  }
+ },
+ "symphogeargx": {
+  "title": "戦姫絶唱シンフォギアGX",
+  "codes": {
+   "W39": 146
+  }
+ },
+ "symphogearxd": {
+  "title": "戦姫絶唱シンフォギアXD UNLIMITED",
+  "codes": {
+   "W52": 138
+  }
+ },
+ "symphogearxded": {
+  "title": "戦姫絶唱シンフォギアXD UNLIMITED EXTEND",
+  "codes": {
+   "W72": 177
+  }
+ },
+ "symphogearaxz": {
+  "title": "戦姫絶唱シンフォギアAXZ",
+  "codes": {
+   "W70": 153
+  }
+ },
+ "symphogearxv": {
+  "title": "戦姫絶唱シンフォギアXV",
+  "codes": {
+   "W89": 160
+  }
+ },
+ "robono": {
+  "title": "ロボティクス・ノーツ",
+  "codes": {
+   "W16": 151
+  }
+ },
+ "vivid": {
+  "title": "ビビッドレッド・オペレーション",
+  "codes": {
+   "W22": 153
+  }
+ },
+ "lovelive": {
+  "title": "ラブライブ！",
+  "codes": {
+   "W24": 199
+  }
+ },
+ "lovelive2.0": {
+  "title": "ラブライブ！Vol.2",
+  "codes": {
+   "W34": 140
+  }
+ },
+ "lovelivesif": {
+  "title": "ラブライブ！ feat.スクールアイドルフェスティバル",
+  "codes": {
+   "W28": 114
+  }
+ },
+ "lovelivesif2.0": {
+  "title": "ラブライブ！ feat.スクールアイドルフェスティバル Vol.2",
+  "codes": {
+   "W36": 179
+  }
+ },
+ "lovelivesif3.0": {
+  "title": "ラブライブ！ feat.スクールアイドルフェスティバル Vol.3～6th Anniversary～",
+  "codes": {
+   "W68": 215
+  }
+ },
+ "lovelivesifvset": {
+  "title": "ラブライブ！ feat.スクールアイドル フェスティバル バラエティセット",
+  "codes": {
+   "WE25": 34
+  }
+ },
+ "loveliveext": {
+  "title": "ラブライブ！ Extra",
+  "codes": {
+   "WE19": 67
+  }
+ },
+ "lovelivesimext": {
+  "title": "ラブライブ！ The School Idol Movie Extra",
+  "codes": {
+   "WE24": 146
+  }
+ },
+ "lovelivepbll": {
+  "title": "プレミアムブースター ラブライブ!スクフェスシリーズ感謝祭 2022【LL】",
+  "codes": {
+   "WE38": 28
+  }
+ },
+ "lovelivesifpbll": {
+  "title": "プレミアムブースター ラブライブ！スクフェスシリーズ10th Anniversary【LL】",
+  "codes": {
+   "WE39": 56
+  }
+ },
+ "lovelivess": {
+  "title": "ラブライブ！サンシャイン!!",
+  "codes": {
+   "W45": 177
+  }
+ },
+ "lovelivessext": {
+  "title": "ラブライブ！サンシャイン!! Extra",
+  "codes": {
+   "WE27": 151
+  }
+ },
+ "lovelivess2.0": {
+  "title": "ラブライブ！サンシャイン!!Vol.2",
+  "codes": {
+   "W53": 181
+  }
+ },
+ "lovelivesssif": {
+  "title": "ラブライブ！サンシャイン!! feat.スクールアイドルフェスティバル～6th Anniversary～",
+  "codes": {
+   "W69": 214
+  }
+ },
+ "lovelivepblss": {
+  "title": "プレミアムブースター ラブライブ!スクフェスシリーズ感謝祭 2022【LSS】",
+  "codes": {
+   "WE38": 28
+  }
+ },
+ "lovelivesssifpblss": {
+  "title": "プレミアムブースター ラブライブ！スクフェスシリーズ10th Anniversary【LSS】",
+  "codes": {
+   "WE39": 55
+  }
+ },
+ "yhn": {
+  "title": "幻日のヨハネ -SUNSHINE in the MIRROR-",
+  "codes": {
+   "W111": 248
+  }
+ },
+ "lovelivenj": {
+  "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 feat.スクールアイドルフェスティバル ALL STARS",
+  "codes": {
+   "W85": 208
+  }
+ },
+ "lovelivenj2.0": {
+  "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+  "codes": {
+   "W97": 178
+  }
+ },
+ "lovelivepblnj": {
+  "title": "プレミアムブースター ラブライブ!スクフェスシリーズ感謝祭 2022【LNJ】",
+  "codes": {
+   "WE38": 37
+  }
+ },
+ "lovelivenjsifpblnj": {
+  "title": "プレミアムブースター ラブライブ！スクフェスシリーズ10th Anniversary【LNJ】",
+  "codes": {
+   "WE39": 72
+  }
+ },
+ "lovelivesp": {
+  "title": "ラブライブ！スーパースター!!",
+  "codes": {
+   "W92": 204
+  }
+ },
+ "lovelivepblsp": {
+  "title": "プレミアムブースター ラブライブ!スクフェスシリーズ感謝祭 2022【LSP】",
+  "codes": {
+   "WE38": 28
+  }
+ },
+ "lhs": {
+  "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ feat. Link！Like！ラブライブ！",
+  "codes": {
+   "W122": 276
+  }
+ },
+ "lsf": {
+  "title": "ラブライブ！スクールアイドルフェスティバル2",
+  "codes": {
+   "W109": 324,
+   "WE39": 1
+  }
+ },
+ "genei": {
+  "title": "幻影ヲ駆ケル太陽",
+  "codes": {
+   "W29": 152
+  }
+ },
+ "nisekoi": {
+  "title": "ニセコイ",
+  "codes": {
+   "W30": 161
+  }
+ },
+ "nisekoiext": {
+  "title": "ニセコイ: Extra",
+  "codes": {
+   "WE22": 77
+  }
+ },
+ "gf": {
+  "title": "ガールフレンド（仮）",
+  "codes": {
+   "W33": 240
+  }
+ },
+ "gf2.0": {
+  "title": "ガールフレンド（仮） Vol.2",
+  "codes": {
+   "W33": 6,
+   "W38": 142
+  }
+ },
+ "tld2nd": {
+  "title": "To LOVEる -とらぶる- ダークネス 2nd",
+  "codes": {
+   "W37": 159
+  }
+ },
+ "tld2nd2.0": {
+  "title": "To LOVEる -とらぶる- ダークネス 2nd Vol.2",
+  "codes": {
+   "W42": 128
+  }
+ },
+ "charlotte1.0": {
+  "title": "Charlotte",
+  "codes": {
+   "W40": 156
+  }
+ },
+ "imc": {
+  "title": "アイドルマスター シンデレラガールズ",
+  "codes": {
+   "W41": 270
+  }
+ },
+ "imc2nd": {
+  "title": "アイドルマスター シンデレラガールズ 2nd SEASON",
+  "codes": {
+   "W43": 192
+  }
+ },
+ "imc3.0": {
+  "title": "アイドルマスター シンデレラガールズ Next Twinkle!",
+  "codes": {
+   "W115": 427
+  }
+ },
+ "imcpb": {
+  "title": "プレミアムブースター アイドルマスター シンデレラガールズ",
+  "codes": {
+   "WE51": 221
+  }
+ },
+ "gochiusa": {
+  "title": "ご注文はうさぎですか？？",
+  "codes": {
+   "W44": 179
+  }
+ },
+ "gochiusaext": {
+  "title": "ご注文はうさぎですか？？ Extra",
+  "codes": {
+   "WE26": 125
+  }
+ },
+ "gochiusadms": {
+  "title": "ご注文はうさぎですか?? ～Dear My Sister～",
+  "codes": {
+   "W57": 194
+  }
+ },
+ "gochiusabloom": {
+  "title": "ご注文はうさぎですか？ BLOOM",
+  "codes": {
+   "W88": 215
+  }
+ },
+ "gochiusare": {
+  "title": "ご注文はうさぎですか？ Re:Edit",
+  "codes": {
+   "W94": 178
+  }
+ },
+ "gochiusapb": {
+  "title": "プレミアムブースター TVアニメ「ご注文はうさぎですか？」10th Anniversary",
+  "codes": {
+   "WE46": 142
+  }
+ },
+ "bd": {
+  "title": "BanG Dream!",
+  "codes": {
+   "W47": 258
+  }
+ },
+ "bd4.0": {
+  "title": "BanG Dream!Vol.2",
+  "codes": {
+   "W73": 357
+  }
+ },
+ "bd2.0": {
+  "title": "バンドリ！ ガールズバンドパーティ！",
+  "codes": {
+   "W54": 289
+  }
+ },
+ "bd3.0": {
+  "title": "バンドリ！ ガールズバンドパーティ! Vol.2",
+  "codes": {
+   "W63": 280,
+   "W54": 10
+  }
+ },
+ "bd2.0td": {
+  "title": "バンドリ！ ガールズバンドパーティ！トライアルデッキ+",
+  "codes": {
+   "W54": 132
+  }
+ },
+ "bdsp": {
+  "title": "スペシャルパック「バンドリ! ガールズバンドパーティ!」",
+  "codes": {
+   "WE31": 143
+  }
+ },
+ "bdpb": {
+  "title": "プレミアムブースター バンドリ! ガールズバンドパーティ!",
+  "codes": {
+   "WE32": 91
+  }
+ },
+ "bdextmorras": {
+  "title": "BanG Dream!「Morfonica×RAISE A SUILEN」 Extra",
+  "codes": {
+   "WE34": 147
+  }
+ },
+ "bdextppros": {
+  "title": "BanG Dream!「Poppin’Party×Roselia」Extra",
+  "codes": {
+   "WE35": 156
+  }
+ },
+ "bd5th": {
+  "title": "バンドリ！ ガールズバンドパーティ！ 5th Anniversary",
+  "codes": {
+   "W95": 351
+  }
+ },
+ "bdpb2.0": {
+  "title": "プレミアムブースター バンドリ！ ガールズバンドパーティ！ Countdown Collection",
+  "codes": {
+   "WE42": 409
+  }
+ },
+ "bd5.0": {
+  "title": "MyGO!!!!!×Ave Mujica",
+  "codes": {
+   "W125": 352
+  }
+ },
+ "bdpb3.0": {
+  "title": "プレミアムブースター BanG Dream! 10th Anniversary!",
+  "codes": {
+   "WE49": 225
+  }
+ },
+ "bdytd": {
+  "title": "BanG Dream! [夢限大みゅーたいぷ]",
+  "codes": {
+   "W135": 303
+  }
+ },
+ "konosuba": {
+  "title": "この素晴らしい世界に祝福を！",
+  "codes": {
+   "W49": 160
+  }
+ },
+ "konosuba2.0": {
+  "title": "この素晴らしい世界に祝福を！ 2",
+  "codes": {
+   "W55": 135
+  }
+ },
+ "konosubare": {
+  "title": "この素晴らしい世界に祝福を！ Re:Edit",
+  "codes": {
+   "W75": 135
+  }
+ },
+ "konosuba3.0": {
+  "title": "映画 この素晴らしい世界に祝福を！紅伝説",
+  "codes": {
+   "W76": 140
+  }
+ },
+ "kmn": {
+  "title": "けものフレンズ",
+  "codes": {
+   "W51": 170
+  }
+ },
+ "hinaext1.0": {
+  "title": "「ひなろじ ～from Luck ＆ Logic～」Vol.1 Extra",
+  "codes": {
+   "WE28": 118
+  }
+ },
+ "hinaext2.0": {
+  "title": "「ひなろじ ～from Luck ＆ Logic～」Vol.2 Extra",
+  "codes": {
+   "WE29": 113
+  }
+ },
+ "saekano": {
+  "title": "冴えない彼女の育てかた",
+  "codes": {
+   "W56": 165
+  }
+ },
+ "saekano2.0": {
+  "title": "冴えない彼女の育てかた♭",
+  "codes": {
+   "W71": 135
+  }
+ },
+ "saekano3.0": {
+  "title": "冴えない彼女の育てかた Fine",
+  "codes": {
+   "W98": 147
+  }
+ },
+ "smp": {
+  "title": "Summer Pockets",
+  "codes": {
+   "W60": 179
+  }
+ },
+ "smp2.0": {
+  "title": "Summer Pockets REFLECTION BLUE",
+  "codes": {
+   "W82": 143
+  }
+ },
+ "smpre": {
+  "title": "Summer Pockets REFLECTION BLUE Re:Edit",
+  "codes": {
+   "W130": 256
+  }
+ },
+ "smp3.0": {
+  "title": "TVアニメ『Summer Pockets』",
+  "codes": {
+   "W137": 273
+  }
+ },
+ "yys": {
+  "title": "ゆらぎ荘の幽奈さん",
+  "codes": {
+   "W61": 165
+  }
+ },
+ "kadokawas": {
+  "title": "角川スニーカー文庫",
+  "codes": {
+   "W62": 191
+  }
+ },
+ "kadokawas2.0": {
+  "title": "角川スニーカー文庫 Vol.2",
+  "codes": {
+   "W123": 379
+  }
+ },
+ "ccs": {
+  "title": "カードキャプターさくら クリアカード編",
+  "codes": {
+   "W66": 169
+  }
+ },
+ "ccs25th": {
+  "title": "カードキャプターさくら 25th Anniversary",
+  "codes": {
+   "W113": 203
+  }
+ },
+ "sby": {
+  "title": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+  "codes": {
+   "W64": 168
+  }
+ },
+ "sby2.0": {
+  "title": "青春ブタ野郎はゆめみる少女の夢を見ない",
+  "codes": {
+   "W77": 144
+  }
+ },
+ "sby3.0": {
+  "title": "『青春ブタ野郎』シリーズ",
+  "codes": {
+   "W114": 209
+  }
+ },
+ "sby4.0": {
+  "title": "青春ブタ野郎はサンタクロースの夢を見ない",
+  "codes": {
+   "W136": 226
+  }
+ },
+ "fujimif": {
+  "title": "富士見ファンタジア文庫",
+  "codes": {
+   "W65": 200
+  }
+ },
+ "fujimif2.0": {
+  "title": "富士見ファンタジア文庫 Vol.2",
+  "codes": {
+   "W120": 407
+  }
+ },
+ "key20th": {
+  "title": "Key 20th Anniversary",
+  "codes": {
+   "W78": 201
+  }
+ },
+ "key2.0": {
+  "title": "Key all-star",
+  "codes": {
+   "W102": 198
+  }
+ },
+ "keypb": {
+  "title": "プレミアムブースター Key 25th Anniversary",
+  "codes": {
+   "WE50": 149
+  }
+ },
+ "dal": {
+  "title": "デート・ア・ライブ",
+  "codes": {
+   "W79": 168
+  }
+ },
+ "dalext1.0": {
+  "title": "デート・ア・バレット Extra",
+  "codes": {
+   "WE33": 108
+  }
+ },
+ "dal2.0": {
+  "title": "デート・ア・ライブ Vol.2",
+  "codes": {
+   "W99": 153
+  }
+ },
+ "dal3.0": {
+  "title": "デート・ア・ライブ Vol.3",
+  "codes": {
+   "W131": 229
+  }
+ },
+ "5hy": {
+  "title": "五等分の花嫁",
+  "codes": {
+   "W83": 326
+  }
+ },
+ "5hy2.0": {
+  "title": "五等分の花嫁∬",
+  "codes": {
+   "W90": 223
+  }
+ },
+ "5hy3.0": {
+  "title": "映画「五等分の花嫁」",
+  "codes": {
+   "W101": 225
+  }
+ },
+ "5hypb": {
+  "title": "プレミアムブースター 五等分の花嫁∽",
+  "codes": {
+   "WE43": 108
+  }
+ },
+ "prd": {
+  "title": "アニメ プリンセスコネクト！Re:Dive",
+  "codes": {
+   "W84": 214
+  }
+ },
+ "prd2.0": {
+  "title": "アニメ プリンセスコネクト！Re:Dive Season 2",
+  "codes": {
+   "W100": 196
+  }
+ },
+ "knk": {
+  "title": "彼女、お借りします",
+  "codes": {
+   "W86": 167
+  }
+ },
+ "knk2.0": {
+  "title": "彼女、お借りします Vol.2",
+  "codes": {
+   "W132": 243
+  }
+ },
+ "dbg": {
+  "title": "神様になった日",
+  "codes": {
+   "W87": 167
+  }
+ },
+ "hol": {
+  "title": "ブースターパック ホロライブプロダクション",
+  "codes": {
+   "W91": 356
+  }
+ },
+ "holtd": {
+  "title": "トライアルデッキ+ ホロライブプロダクション",
+  "codes": {
+   "W91": 258
+  }
+ },
+ "holpb": {
+  "title": "プレミアムブースター ホロライブプロダクション",
+  "codes": {
+   "WE36": 161
+  }
+ },
+ "hol2.0": {
+  "title": "ホロライブプロダクション Vol.2",
+  "codes": {
+   "W104": 417
+  }
+ },
+ "holpb2.0": {
+  "title": "プレミアムブースター ホロライブプロダクション Summer Collection",
+  "codes": {
+   "WE44": 173
+  }
+ },
+ "holtd2.0": {
+  "title": "プレミアムセット ホロライブプロダクション feat.ヴァイスシュヴァルツアンバサダー",
+  "codes": {
+   "WE45": 34
+  }
+ },
+ "zls": {
+  "title": "ゾンビランドサガ リベンジ",
+  "codes": {
+   "W93": 183
+  }
+ },
+ "kmd": {
+  "title": "小林さんちのメイドラゴン",
+  "codes": {
+   "W96": 211
+  }
+ },
+ "hbr": {
+  "title": "ヘブンバーンズレッド",
+  "codes": {
+   "W103": 265
+  }
+ },
+ "hbr2.0": {
+  "title": "ヘブンバーンズレッド Vol.2",
+  "codes": {
+   "W117": 231
+  }
+ },
+ "lrc": {
+  "title": "リコリス・リコイル",
+  "codes": {
+   "W105": 208
+  }
+ },
+ "lrcpb": {
+  "title": "プレミアムブースター リコリス・リコイル",
+  "codes": {
+   "WE47": 122
+  }
+ },
+ "uma": {
+  "title": "ウマ娘 プリティーダービー",
+  "codes": {
+   "W106": 405
+  }
+ },
+ "uma2.0": {
+  "title": "劇場版『ウマ娘 プリティーダービー 新時代の扉』",
+  "codes": {
+   "W119": 203
+  }
+ },
+ "uma3.0": {
+  "title": "アニメ『ウマ娘 シンデレラグレイ』",
+  "codes": {
+   "W134": 227
+  }
+ },
+ "btr": {
+  "title": "ぼっち・ざ・ろっく！",
+  "codes": {
+   "W107": 252
+  }
+ },
+ "ags": {
+  "title": "アリス・ギア・アイギス Expansion",
+  "codes": {
+   "W108": 203
+  }
+ },
+ "ayt": {
+  "title": "あやかしトライアングル",
+  "codes": {
+   "W110": 202
+  }
+ },
+ "bav": {
+  "title": "ブルーアーカイブ",
+  "codes": {
+   "W112": 334
+  }
+ },
+ "bav2.0": {
+  "title": "ブルーアーカイブ The Animation",
+  "codes": {
+   "W129": 225
+  }
+ },
+ "yrc": {
+  "title": "『ゆるキャン△ SEASON３』",
+  "codes": {
+   "W116": 275
+  }
+ },
+ "ctb": {
+  "title": "『キャプテン翼』",
+  "codes": {
+   "W118": 203
+  }
+ },
+ "gim": {
+  "title": "学園アイドルマスター",
+  "codes": {
+   "W124": 335
+  }
+ },
+ "amg": {
+  "title": "甘神さんちの縁結び",
+  "codes": {
+   "W121": 264
+  }
+ },
+ "aoh": {
+  "title": "あおぎり高校",
+  "codes": {
+   "W127": 354
+  }
+ },
+ "mki": {
+  "title": "負けヒロインが多すぎる！",
+  "codes": {
+   "W126": 274
+  }
+ },
+ "kms": {
+  "title": "きんいろモザイク 15th Anniversary",
+  "codes": {
+   "W133": 279
+  }
+ },
+ "vrgext": {
+  "title": "VIRTUAL GIRL @ WORLD’S END",
+  "codes": {
+   "WE52": 147
+  }
+ },
+ "anm": {
+  "title": "anemoi",
+  "codes": {
+   "W138": 304
+  }
+ },
+ "brd": {
+  "title": "ブラウンダスト2",
+  "codes": {
+   "W139": 310
+  }
+ },
+ "sts": {
+  "title": "ステラソラ",
+  "codes": {
+   "W140": 299
+  }
+ },
+ "gup": {
+  "title": "ガールズ＆パンツァー",
+  "codes": {
+   "W141": 380
+  }
+ },
+ "cpk": {
+  "title": "プレミアムブースター 超かぐや姫！",
+  "codes": {}
+ },
+ "p3": {
+  "title": "ペルソナ3",
+  "codes": {
+   "S01": 143
+  }
+ },
+ "p3chronicle": {
+  "title": "ヴァイスシュヴァルツクロニクル ペルソナ3",
+  "codes": {
+   "SC01": 131
+  }
+ },
+ "p3rpb": {
+  "title": "プレミアムブースター ペルソナ３ リロード",
+  "codes": {
+   "SE46": 131
+  }
+ },
+ "p4": {
+  "title": "ペルソナ4",
+  "codes": {
+   "S08": 139
+  }
+ },
+ "animep4": {
+  "title": "TVアニメ「ペルソナ4」",
+  "codes": {
+   "SE12": 23
+  }
+ },
+ "p5": {
+  "title": "ペルソナ5",
+  "codes": {
+   "S45": 165
+  }
+ },
+ "p4ext": {
+  "title": "ペルソナ4 Extra",
+  "codes": {
+   "SE01": 37
+  }
+ },
+ "animep4ext1.0": {
+  "title": "TVアニメ「ペルソナ4」 Extra",
+  "codes": {
+   "SE12": 96
+  }
+ },
+ "p4uext1.0": {
+  "title": "P4U Extra",
+  "codes": {
+   "SE15": 77
+  }
+ },
+ "pqext": {
+  "title": "ペルソナQ シャドウ オブ ザ ラビリンス Extra",
+  "codes": {
+   "SE21": 63
+  }
+ },
+ "p30th": {
+  "title": "Persona 30th Anniversary",
+  "codes": {
+   "S138": 325
+  }
+ },
+ "dg": {
+  "title": "魔界戦記ディスガイア",
+  "codes": {
+   "S02": 149
+  }
+ },
+ "dgext1.0": {
+  "title": "魔界戦記ディスガイア4 Extra",
+  "codes": {
+   "SE08": 102
+  }
+ },
+ "dgd2ext": {
+  "title": "ディスガイアD2 Extra",
+  "codes": {
+   "SE17": 79
+  }
+ },
+ "fs": {
+  "title": "Fate/stay night",
+  "codes": {
+   "S03": 145
+  }
+ },
+ "fh": {
+  "title": "Fate/hollow ataraxia Extra",
+  "codes": {
+   "SE03": 99
+  }
+ },
+ "fz": {
+  "title": "Fate/Zero",
+  "codes": {
+   "S17": 154
+  }
+ },
+ "fsubw": {
+  "title": "Fate/stay night [Unlimited Blade Works]",
+  "codes": {
+   "S34": 149
+  }
+ },
+ "fsubw2.0": {
+  "title": "Fate/stay night [Unlimited Blade Works] Vol.II",
+  "codes": {
+   "S36": 126
+  }
+ },
+ "fzext": {
+  "title": "Fate/Zero Extra",
+  "codes": {
+   "SE13": 57
+  }
+ },
+ "fshf": {
+  "title": "劇場版「Fate/stay night [Heaven’s Feel]」",
+  "codes": {
+   "S64": 140
+  }
+ },
+ "fshf2.0": {
+  "title": "劇場版「Fate/stay night [Heaven’s Feel]」Vol.2",
+  "codes": {
+   "S77": 139
+  }
+ },
+ "fapo": {
+  "title": "Fate/Apocrypha",
+  "codes": {
+   "S53": 157
+  }
+ },
+ "fgo": {
+  "title": "Fate/Grand Order -絶対魔獣戦線バビロニア-",
+  "codes": {
+   "S75": 165
+  }
+ },
+ "fgo2.0": {
+  "title": "劇場版 Fate/Grand Order -神聖円卓領域キャメロット-",
+  "codes": {
+   "S87": 145
+  }
+ },
+ "fpi": {
+  "title": "Fate/kaleid liner プリズマ☆イリヤ Extra",
+  "codes": {
+   "SE18": 77
+  }
+ },
+ "fpi2.0": {
+  "title": "Fate/kaleid liner プリズマ☆イリヤ ツヴァイ! Extra",
+  "codes": {
+   "SE24": 106
+  }
+ },
+ "fpi2.0helz": {
+  "title": "Fate/kaleid liner プリズマ☆イリヤ ツヴァイ ヘルツ！",
+  "codes": {
+   "S40": 127
+  }
+ },
+ "fpi3.0": {
+  "title": "Fate/kaleid liner プリズマ☆イリヤ ドライ!! Extra",
+  "codes": {
+   "SE31": 107
+  }
+ },
+ "fpi4.0": {
+  "title": "Fate/kaleid liner Prisma☆Illya プリズマ☆ファンタズム Extra",
+  "codes": {
+   "SE36": 97
+  }
+ },
+ "se": {
+  "title": "シャイニング・フォース イクサ",
+  "codes": {
+   "S04": 149
+  }
+ },
+ "sre": {
+  "title": "シャイニング・レゾナンス Extra",
+  "codes": {
+   "SE25": 100
+  }
+ },
+ "kf": {
+  "title": "THE KING OF FIGHTERS",
+  "codes": {
+   "S05": 144
+  }
+ },
+ "kfpb": {
+  "title": "プレミアムブースター THE KING OF FIGHTERS",
+  "codes": {
+   "SE43": 130
+  }
+ },
+ "sb": {
+  "title": "戦国BASARA",
+  "codes": {
+   "S06": 145
+  }
+ },
+ "sbext1.0": {
+  "title": "TVアニメ 戦国BASARA弐 Extra",
+  "codes": {
+   "SE05": 94
+  }
+ },
+ "im": {
+  "title": "THE IDOLM@STER",
+  "codes": {
+   "S07": 157
+  }
+ },
+ "imd": {
+  "title": "THE IDOLM@STER Deary Stars Extra",
+  "codes": {
+   "SE04": 75
+  }
+ },
+ "im2.0": {
+  "title": "THE IDOLM@STER2",
+  "codes": {
+   "S14": 160
+  }
+ },
+ "animeim": {
+  "title": "アニメ アイドルマスター",
+  "codes": {
+   "S21": 187
+  }
+ },
+ "imm": {
+  "title": "劇場版「THE IDOLM@STER MOVIE 輝きの向こう側へ！」",
+  "codes": {
+   "S30": 146
+  }
+ },
+ "im765proext": {
+  "title": "アイドルマスター ミニキャラパック 『765pro』 Extra",
+  "codes": {
+   "SE27": 28
+  }
+ },
+ "impset": {
+  "title": "パワーアップセット アイドルマスター",
+  "codes": {
+   "SP01": 33
+  }
+ },
+ "impb": {
+  "title": "プレミアムブースター アイドルマスター 765PRO ALLSTARS",
+  "codes": {
+   "SE52": 167
+  }
+ },
+ "ims": {
+  "title": "アイドルマスター ミリオンライブ!",
+  "codes": {
+   "S61": 293
+  }
+ },
+ "ims2.0": {
+  "title": "アイドルマスター ミリオンライブ! Welcome to the New St@ge",
+  "codes": {
+   "S93": 287
+  }
+ },
+ "imspb": {
+  "title": "プレミアムブースター アイドルマスター ミリオンライブ!",
+  "codes": {
+   "SE55": 206
+  }
+ },
+ "isc": {
+  "title": "ブースターパック「アイドルマスター シャイニーカラーズ」",
+  "codes": {
+   "S81": 254
+  }
+ },
+ "isctd": {
+  "title": "トライアルデッキ+「アイドルマスター シャイニーカラーズ」",
+  "codes": {
+   "S81": 151
+  }
+ },
+ "isc2.0": {
+  "title": "アイドルマスター シャイニーカラーズ Shine More!",
+  "codes": {
+   "S110": 306
+  }
+ },
+ "iscpb": {
+  "title": "プレミアムブースター アイドルマスター シャイニーカラーズ",
+  "codes": {
+   "SE53": 164
+  }
+ },
+ "ft": {
+  "title": "FAIRY TAIL",
+  "codes": {
+   "S09": 147
+  }
+ },
+ "ftext1.0": {
+  "title": "FAIRY TAIL Extra",
+  "codes": {
+   "SE10": 103
+  }
+ },
+ "ft2.0": {
+  "title": "FAIRY TAIL 100年クエスト",
+  "codes": {
+   "S120": 236
+  }
+ },
+ "mb": {
+  "title": "MELTY BLOOD",
+  "codes": {
+   "S10": 146
+  }
+ },
+ "kk": {
+  "title": "空の境界",
+  "codes": {}
+ },
+ "eva": {
+  "title": "ヱヴァンゲリヲン新劇場版",
+  "codes": {
+   "S12": 142
+  }
+ },
+ "tmh": {
+  "title": "探偵オペラ ミルキィホームズ",
+  "codes": {
+   "S11": 180
+  }
+ },
+ "tmh2.0": {
+  "title": "探偵オペラ ミルキィホームズ2",
+  "codes": {
+   "S19": 169
+  }
+ },
+ "tmh2nd": {
+  "title": "探偵オペラ ミルキィホームズ セカンドステージエディション",
+  "codes": {
+   "S33": 174
+  }
+ },
+ "tmhext": {
+  "title": "探偵オペラ ミルキィホームズ 怪盗帝国の逆襲 Extra",
+  "codes": {
+   "SE09": 60
+  }
+ },
+ "tmhext2.0": {
+  "title": "探偵オペラ ミルキィホームズ G4の反撃 Extra",
+  "codes": {
+   "SE11": 97
+  }
+ },
+ "tmhmovie": {
+  "title": "劇場版 探偵オペラ ミルキィホームズ 〜逆襲のミルキィホームズ〜 Extra",
+  "codes": {
+   "SE29": 121
+  }
+ },
+ "tmhffpp": {
+  "title": "ミルキィホームズファンファンパーリーパック♪ Extra",
+  "codes": {
+   "SJ01": 147
+  }
+ },
+ "tmhext3.0": {
+  "title": "ブシロード スリーブコレクションエクストラ 探偵オペラ ミルキィホームズ",
+  "codes": {
+   "SE34": 5
+  }
+ },
+ "brext1.0": {
+  "title": "ブラック★ロックシューター Extra",
+  "codes": {
+   "SE06": 76
+  }
+ },
+ "katanaext": {
+  "title": "刀語 Extra",
+  "codes": {
+   "SE07": 106
+  }
+ },
+ "bake": {
+  "title": "化物語",
+  "codes": {
+   "S15": 147
+  }
+ },
+ "nisem": {
+  "title": "偽物語",
+  "codes": {
+   "S24": 105
+  }
+ },
+ "monogatari2nd": {
+  "title": "<物語>シリーズ セカンドシーズン",
+  "codes": {
+   "S39": 136
+  }
+ },
+ "mfi": {
+  "title": "劇場版マクロスF~虚空歌姫~",
+  "codes": {
+   "S13": 150
+  }
+ },
+ "mdepb": {
+  "title": "マクロスΔ",
+  "codes": {
+   "SE45": 155
+  }
+ },
+ "gc": {
+  "title": "ギルティクラウン",
+  "codes": {
+   "S16": 165
+  }
+ },
+ "aw": {
+  "title": "アクセル・ワールド",
+  "codes": {
+   "S18": 149
+  }
+ },
+ "awib": {
+  "title": "アクセル・ワールド -インフィニット・バースト-",
+  "codes": {
+   "S43": 127
+  }
+ },
+ "sao": {
+  "title": "ソードアート・オンライン",
+  "codes": {
+   "S20": 154
+  }
+ },
+ "sao2.0": {
+  "title": "ソードアート・オンライン vol.2",
+  "codes": {
+   "S26": 106
+  }
+ },
+ "saore": {
+  "title": "ソードアート・オンライン Re：Edit",
+  "codes": {
+   "S47": 149
+  }
+ },
+ "saoos": {
+  "title": "劇場版 ソードアート・オンライン -オーディナル・スケール-",
+  "codes": {
+   "S51": 133
+  }
+ },
+ "saoaz": {
+  "title": "ソードアート・オンライン アリシゼーション",
+  "codes": {
+   "S65": 170
+  }
+ },
+ "saoaz2.0": {
+  "title": "ソードアート・オンライン アリシゼーション Vol.2",
+  "codes": {
+   "S80": 148
+  }
+ },
+ "sao10th": {
+  "title": "ソードアート・オンライン 10th Anniversary",
+  "codes": {
+   "S71": 211
+  }
+ },
+ "sao10th2.0": {
+  "title": "アニメ ソードアート・オンライン 10th Anniversary",
+  "codes": {
+   "S100": 213
+  }
+ },
+ "sao2ext": {
+  "title": "ソードアート・オンラインII Extra",
+  "codes": {
+   "SE23": 110
+  }
+ },
+ "sao2ext2.0": {
+  "title": "ソードアート・オンラインII Vol.2 Extra",
+  "codes": {
+   "SE26": 77
+  }
+ },
+ "ggo": {
+  "title": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+  "codes": {
+   "S59": 164
+  }
+ },
+ "ggoext": {
+  "title": "ソードアート・オンライン オルタナティブ ガンゲイル・オンラインII Extra",
+  "codes": {
+   "SE50": 140
+  }
+ },
+ "ca": {
+  "title": "CANAAN Extra",
+  "codes": {
+   "SE02": 58
+  }
+ },
+ "miku": {
+  "title": "初音ミク -Project DIVA- f",
+  "codes": {
+   "S22": 195
+  }
+ },
+ "miku2.0": {
+  "title": "初音ミク -Project DIVA- f 2nd",
+  "codes": {
+   "S29": 181
+  }
+ },
+ "mikuext1.0": {
+  "title": "初音ミク -Project DIVA- X HD Extra",
+  "codes": {
+   "SE32": 118
+  }
+ },
+ "ppext": {
+  "title": "PSYCHO-PASS Extra",
+  "codes": {
+   "SE14": 77
+  }
+ },
+ "gargan": {
+  "title": "翠星のガルガンティア",
+  "codes": {
+   "S23": 146
+  }
+ },
+ "ds2ext": {
+  "title": "TVアニメ「デビルサバイバー2」 Extra",
+  "codes": {
+   "SE16": 95
+  }
+ },
+ "kill": {
+  "title": "キルラキル",
+  "codes": {
+   "S27": 151
+  }
+ },
+ "killpset": {
+  "title": "パワーアップセット キルラキル",
+  "codes": {
+   "SP03": 18
+  }
+ },
+ "logho": {
+  "title": "ログ・ホライズン Extra",
+  "codes": {
+   "SE20": 132
+  }
+ },
+ "loghopset": {
+  "title": "パワーアップセット ログ・ホライズン",
+  "codes": {
+   "SP02": 17
+  }
+ },
+ "kancolle": {
+  "title": "艦隊これくしょん -艦これ-",
+  "codes": {
+   "S25": 268
+  }
+ },
+ "kancolle2.0": {
+  "title": "艦隊これくしょん -艦これ- 第二艦隊",
+  "codes": {
+   "S31": 159
+  }
+ },
+ "kancolle3.0": {
+  "title": "艦隊これくしょん -艦これ- 到着！欧州からの増派艦隊",
+  "codes": {
+   "S42": 135
+  }
+ },
+ "kancolle4.0": {
+  "title": "艦隊これくしょん -艦これ-5th Phase",
+  "codes": {
+   "S67": 185
+  }
+ },
+ "kancolleext": {
+  "title": "艦隊これくしょん -艦これ- 深海棲艦見ゆ Extra",
+  "codes": {
+   "SE28": 117
+  }
+ },
+ "shinchan": {
+  "title": "クレヨンしんちゃん",
+  "codes": {
+   "S28": 152
+  }
+ },
+ "shinchan2.0": {
+  "title": "映画クレヨンしんちゃん",
+  "codes": {
+   "S114": 244
+  }
+ },
+ "gstext": {
+  "title": "超爆裂異次元メンコバトル ギガントシューターつかさ Extra",
+  "codes": {
+   "SE22": 97
+  }
+ },
+ "tf": {
+  "title": "テラフォーマーズ",
+  "codes": {
+   "S32": 151
+  }
+ },
+ "aot": {
+  "title": "進撃の巨人",
+  "codes": {
+   "S35": 169
+  }
+ },
+ "aot2.0": {
+  "title": "進撃の巨人 Vol.2",
+  "codes": {
+   "S50": 155
+  }
+ },
+ "sgs": {
+  "title": "スクールガールストライカーズ",
+  "codes": {
+   "S37": 231
+  }
+ },
+ "puyopuyo": {
+  "title": "ぷよぷよ",
+  "codes": {
+   "S38": 171
+  }
+ },
+ "oms": {
+  "title": "おそ松さん",
+  "codes": {
+   "S41": 190
+  }
+ },
+ "rinneext": {
+  "title": "境界のRINNE Extra",
+  "codes": {
+   "SE30": 133
+  }
+ },
+ "kiznaiver": {
+  "title": "キズナイーバー",
+  "codes": {
+   "S44": 154
+  }
+ },
+ "rz": {
+  "title": "Re：ゼロから始める異世界生活",
+  "codes": {
+   "S46": 202
+  }
+ },
+ "rz2.0": {
+  "title": "Re：ゼロから始める異世界生活Vol.2",
+  "codes": {
+   "S55": 142
+  }
+ },
+ "rz3.0": {
+  "title": "Re:ゼロから始める異世界生活 Memory Snow",
+  "codes": {
+   "S68": 136
+  }
+ },
+ "rz4.0": {
+  "title": "Re:ゼロから始める異世界生活Vol.3",
+  "codes": {
+   "S116": 228
+  }
+ },
+ "rz5.0": {
+  "title": "Re:ゼロから始める異世界生活Vol.4",
+  "codes": {
+   "S132": 256
+  }
+ },
+ "rzext1.0": {
+  "title": "Re:ゼロから始める異世界生活 氷結の絆 Extra",
+  "codes": {
+   "SE35": 112
+  }
+ },
+ "chain": {
+  "title": "チェインクロニクル 〜ヘクセイタスの閃〜",
+  "codes": {
+   "S48": 168
+  }
+ },
+ "starwars": {
+  "title": "STAR WARS",
+  "codes": {
+   "S49": 181
+  }
+ },
+ "starwars2.0": {
+  "title": "カムバックブースター STAR WARS",
+  "codes": {
+   "S49": 180
+  }
+ },
+ "starwarspb": {
+  "title": "プレミアムブースター STAR WARS",
+  "codes": {
+   "SE39": 92
+  }
+ },
+ "starwarspb2.0": {
+  "title": "プレミアムブースター STAR WARS Vol.2",
+  "codes": {
+   "SE47": 105
+  }
+ },
+ "gurren": {
+  "title": "天元突破グレンラガン",
+  "codes": {
+   "S52": 156
+  }
+ },
+ "rsl": {
+  "title": "少女☆歌劇 レヴュースタァライト",
+  "codes": {
+   "S56": 217
+  }
+ },
+ "rsl2.0": {
+  "title": "少女☆歌劇 レヴュースタァライト -Re LIVE-",
+  "codes": {
+   "S69": 173
+  }
+ },
+ "rslstageext": {
+  "title": "ポートレートブースター 少女☆歌劇 レヴュースタァライト -The LIVE エーデル- Delight",
+  "codes": {
+   "SE38": 89
+  }
+ },
+ "rsl3.0": {
+  "title": "劇場版 少女☆歌劇 レヴュースタァライト",
+  "codes": {
+   "S98": 190
+  }
+ },
+ "godzilla": {
+  "title": "アニメーション映画『GODZILLA』TD+",
+  "codes": {
+   "S54": 28
+  }
+ },
+ "godzillaext1.0": {
+  "title": "アニメーション映画『GODZILLA』Extra",
+  "codes": {
+   "SE33": 107
+  }
+ },
+ "darlifra": {
+  "title": "ダーリン・イン・ザ・フランキス",
+  "codes": {
+   "S57": 165
+  }
+ },
+ "ngl": {
+  "title": "ノーゲーム・ノーライフ",
+  "codes": {
+   "S58": 166
+  }
+ },
+ "stg": {
+  "title": "STEINS;GATE",
+  "codes": {
+   "S60": 185
+  }
+ },
+ "ovl": {
+  "title": "オーバーロード",
+  "codes": {
+   "S62": 172
+  }
+ },
+ "ovl2.0": {
+  "title": "オーバーロード Vol.2",
+  "codes": {
+   "S99": 153
+  }
+ },
+ "ovlext": {
+  "title": "劇場版「オーバーロード」聖王国編 Extra",
+  "codes": {
+   "SE51": 141
+  }
+ },
+ "ovlpb": {
+  "title": "プレミアムブースター 原作 オーバーロード",
+  "codes": {
+   "SE54": 213
+  }
+ },
+ "gbs": {
+  "title": "ゴブリンスレイヤー",
+  "codes": {
+   "S63": 163
+  }
+ },
+ "jj": {
+  "title": "ジョジョの奇妙な冒険 黄金の風",
+  "codes": {
+   "S66": 188
+  }
+ },
+ "jjpbsdc": {
+  "title": "プレミアムブースター ジョジョの奇妙な冒険 スターダストクルセイダース",
+  "codes": {
+   "SE41": 129
+  }
+ },
+ "jjpbso": {
+  "title": "プレミアムブースター ジョジョの奇妙な冒険 ストーンオーシャン",
+  "codes": {
+   "SE42": 131
+  }
+ },
+ "tsk": {
+  "title": "転生したらスライムだった件",
+  "codes": {
+   "S70": 165
+  }
+ },
+ "tsk2.0": {
+  "title": "転生したらスライムだった件 Vol.2",
+  "codes": {
+   "S82": 138
+  }
+ },
+ "tsk3.0": {
+  "title": "転生したらスライムだった件 Vol.3",
+  "codes": {
+   "S101": 174
+  }
+ },
+ "gri": {
+  "title": "グリザイアの果実",
+  "codes": {
+   "S72": 181
+  }
+ },
+ "gri2.0": {
+  "title": "グリザイアの果実 Vol.2",
+  "codes": {
+   "S84": 208
+  }
+ },
+ "gri3.0": {
+  "title": "グリザイア：ファントムトリガー",
+  "codes": {
+   "S112": 223
+  }
+ },
+ "lily": {
+  "title": "アサルトリリィ BOUQUET",
+  "codes": {
+   "S76": 252
+  }
+ },
+ "lily2.0": {
+  "title": "アサルトリリィ Vol.2",
+  "codes": {
+   "S90": 201
+  }
+ },
+ "lilystageext": {
+  "title": "ポートレートブースター アサルトリリィ Last Bullet",
+  "codes": {
+   "SE37": 62
+  }
+ },
+ "lily3.0": {
+  "title": "アサルトリリィ Last Bullet",
+  "codes": {
+   "S127": 261
+  }
+ },
+ "skr": {
+  "title": "新サクラ大戦",
+  "codes": {
+   "S73": 171
+  }
+ },
+ "lod": {
+  "title": "ロストディケイド",
+  "codes": {
+   "S74": 167
+  }
+ },
+ "bfr": {
+  "title": "痛いのは嫌なので防御力に極振りしたいと思います。",
+  "codes": {
+   "S78": 187
+  }
+ },
+ "kgl": {
+  "title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+  "codes": {
+   "S79": 171
+  }
+ },
+ "kgl2.0": {
+  "title": "かぐや様は告らせたい？～天才たちの恋愛頭脳戦～",
+  "codes": {
+   "S95": 172
+  }
+ },
+ "mti": {
+  "title": "無職転生 ～異世界行ったら本気だす～",
+  "codes": {
+   "S83": 177
+  }
+ },
+ "wtr": {
+  "title": "ワールドトリガー",
+  "codes": {
+   "S85": 195
+  }
+ },
+ "dct": {
+  "title": "D_CIDE TRAUMEREI",
+  "codes": {
+   "S86": 201
+  }
+ },
+ "ddm": {
+  "title": "ダンジョンに出会いを求めるのは間違っているだろうか",
+  "codes": {
+   "S88": 168
+  }
+ },
+ "mar": {
+  "title": "Marvel/Card Collection",
+  "codes": {
+   "S89": 199
+  }
+ },
+ "marpb": {
+  "title": "プレミアムブースター MARVEL",
+  "codes": {
+   "SE40": 91
+  }
+ },
+ "mar2.0": {
+  "title": "MARVEL Vol.2",
+  "codes": {
+   "S113": 239
+  }
+ },
+ "mar3.0": {
+  "title": "MARVEL Vol.3 [MARVEL STUDIOS]",
+  "codes": {
+   "S124": 227
+  }
+ },
+ "pjs": {
+  "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+  "codes": {
+   "S91": 403
+  }
+ },
+ "pjs2.0": {
+  "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.2",
+  "codes": {
+   "S109": 213
+  }
+ },
+ "pjs3.0": {
+  "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.3",
+  "codes": {
+   "S125": 271
+  }
+ },
+ "pjsext": {
+  "title": "コレクションパック プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+  "codes": {
+   "SE49": 26
+  }
+ },
+ "trv": {
+  "title": "東京リベンジャーズ",
+  "codes": {
+   "S92": 193
+  }
+ },
+ "pxr": {
+  "title": "PIXAR CHARACTERS",
+  "codes": {
+   "S94": 334
+  }
+ },
+ "pxr2.0": {
+  "title": "Toy Story 30YEARS＆BEYOND",
+  "codes": {
+   "S122": 233
+  }
+ },
+ "azl": {
+  "title": "アズールレーン",
+  "codes": {
+   "S102": 467
+  }
+ },
+ "azl2.0": {
+  "title": "アズールレーン Vol.2",
+  "codes": {
+   "S119": 316
+  }
+ },
+ "ari": {
+  "title": "ありふれた職業で世界最強",
+  "codes": {
+   "S103": 185
+  }
+ },
+ "disney": {
+  "title": "Disney100",
+  "codes": {
+   "S104": 234
+  }
+ },
+ "csm": {
+  "title": "チェンソーマン",
+  "codes": {
+   "S96": 198
+  }
+ },
+ "pad": {
+  "title": "パズル＆ドラゴンズ",
+  "codes": {
+   "S105": 199
+  }
+ },
+ "spy": {
+  "title": "SPY×FAMILY",
+  "codes": {
+   "S106": 205
+  }
+ },
+ "osk": {
+  "title": "【推しの子】",
+  "codes": {
+   "S107": 263
+  }
+ },
+ "osk2.0": {
+  "title": "【推しの子】Vol.2",
+  "codes": {
+   "S121": 226
+  }
+ },
+ "osk3.0": {
+  "title": "【推しの子】Vol.3",
+  "codes": {
+   "S133": 257
+  }
+ },
+ "sfn": {
+  "title": "葬送のフリーレン",
+  "codes": {
+   "S108": 273
+  }
+ },
+ "sfnre": {
+  "title": "葬送のフリーレン 新装版",
+  "codes": {
+   "S128": 238
+  }
+ },
+ "sfn2.0": {
+  "title": "葬送のフリーレン Vol.2",
+  "codes": {
+   "S136": 254
+  }
+ },
+ "d4dj": {
+  "title": "D4DJ Groovy Mix",
+  "codes": {
+   "S97": 409
+  }
+ },
+ "rskext": {
+  "title": "リアセカイ",
+  "codes": {
+   "SE44": 128
+  }
+ },
+ "mr": {
+  "title": "Disney ミラー・ウォリアーズ",
+  "codes": {
+   "S111": 244
+  }
+ },
+ "rkn": {
+  "title": "るろうに剣心 －明治剣客浪漫譚－",
+  "codes": {
+   "S115": 256
+  }
+ },
+ "nik": {
+  "title": "勝利の女神：NIKKE",
+  "codes": {
+   "S117": 357
+  }
+ },
+ "nik2.0": {
+  "title": "勝利の女神：NIKKE Vol.2",
+  "codes": {
+   "S135": 312
+  }
+ },
+ "ddd": {
+  "title": "TVアニメ『ダンダダン』",
+  "codes": {
+   "S118": 299
+  }
+ },
+ "ddd2.0": {
+  "title": "TVアニメ『ダンダダン』Vol.2",
+  "codes": {
+   "S129": 256
+  }
+ },
+ "gcrpb": {
+  "title": "プレミアムブースター ガールズバンドクライ",
+  "codes": {
+   "SE48": 211
+  }
+ },
+ "kj8": {
+  "title": "怪獣８号",
+  "codes": {
+   "S123": 277
+  }
+ },
+ "tal": {
+  "title": "『テイルズ オブ』シリーズ",
+  "codes": {
+   "S126": 310
+  }
+ },
+ "thp": {
+  "title": "東方Project～ Black and White Lotus Land.",
+  "codes": {
+   "S130": 399
+  }
+ },
+ "ga": {
+  "title": "GA文庫",
+  "codes": {
+   "S131": 377
+  }
+ },
+ "gbf": {
+  "title": "グランブルーファンタジー",
+  "codes": {
+   "S134": 361
+  }
+ },
+ "mjs": {
+  "title": "魔法少女ノ魔女裁判",
+  "codes": {
+   "S137": 41
+  }
+ },
+ "woo": {
+  "title": "うーさーのその日暮らし",
+  "codes": {
+   "SE19": 24
+  }
+ },
+ "siyoko": {
+  "title": "カードゲームしよ子 アルティメットスターター",
+  "codes": {
+   "WS01": 60
+  }
+ },
+ "dengeki": {
+  "title": "電撃文庫",
+  "codes": {
+   "WS02": 401
+  }
+ },
+ "promo": {
+  "title": "その他プロモーションカード",
+  "codes": {
+   "W30": 1
+  }
+ }
+}
