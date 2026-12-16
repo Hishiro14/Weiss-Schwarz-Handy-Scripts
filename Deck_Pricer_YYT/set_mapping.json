@@ -1,0 +1,2401 @@
+{
+    "S01": {
+        "title": "ペルソナ3",
+        "slugs": [
+            "p3"
+        ]
+    },
+    "S02": {
+        "title": "魔界戦記ディスガイア",
+        "slugs": [
+            "dg"
+        ]
+    },
+    "S03": {
+        "title": "Fate/stay night",
+        "slugs": [
+            "fs"
+        ]
+    },
+    "S04": {
+        "title": "シャイニング・フォース イクサ",
+        "slugs": [
+            "se"
+        ]
+    },
+    "S05": {
+        "title": "THE KING OF FIGHTERS",
+        "slugs": [
+            "kf"
+        ]
+    },
+    "S06": {
+        "title": "戦国BASARA",
+        "slugs": [
+            "sb"
+        ]
+    },
+    "S07": {
+        "title": "THE IDOLM@STER",
+        "slugs": [
+            "im"
+        ]
+    },
+    "S08": {
+        "title": "ペルソナ4",
+        "slugs": [
+            "p4"
+        ]
+    },
+    "S09": {
+        "title": "FAIRY TAIL",
+        "slugs": [
+            "ft"
+        ]
+    },
+    "S10": {
+        "title": "MELTY BLOOD",
+        "slugs": [
+            "mb"
+        ]
+    },
+    "S11": {
+        "title": "探偵オペラ ミルキィホームズ",
+        "slugs": [
+            "tmh"
+        ]
+    },
+    "S12": {
+        "title": "ヱヴァンゲリヲン新劇場版",
+        "slugs": [
+            "eva"
+        ]
+    },
+    "S13": {
+        "title": "劇場版マクロスF~虚空歌姫~",
+        "slugs": [
+            "mfi"
+        ]
+    },
+    "S14": {
+        "title": "THE IDOLM@STER2",
+        "slugs": [
+            "im2.0"
+        ]
+    },
+    "S15": {
+        "title": "化物語",
+        "slugs": [
+            "bake"
+        ]
+    },
+    "S16": {
+        "title": "ギルティクラウン",
+        "slugs": [
+            "gc"
+        ]
+    },
+    "S17": {
+        "title": "Fate/Zero",
+        "slugs": [
+            "fz"
+        ]
+    },
+    "S18": {
+        "title": "アクセル・ワールド",
+        "slugs": [
+            "aw"
+        ]
+    },
+    "S19": {
+        "title": "探偵オペラ ミルキィホームズ2",
+        "slugs": [
+            "tmh2.0"
+        ]
+    },
+    "S20": {
+        "title": "ソードアート・オンライン",
+        "slugs": [
+            "sao"
+        ]
+    },
+    "S21": {
+        "title": "アニメ アイドルマスター",
+        "slugs": [
+            "animeim"
+        ]
+    },
+    "S22": {
+        "title": "初音ミク -Project DIVA- f",
+        "slugs": [
+            "miku"
+        ]
+    },
+    "S23": {
+        "title": "翠星のガルガンティア",
+        "slugs": [
+            "gargan"
+        ]
+    },
+    "S24": {
+        "title": "偽物語",
+        "slugs": [
+            "nisem"
+        ]
+    },
+    "S25": {
+        "title": "艦隊これくしょん -艦これ-",
+        "slugs": [
+            "kancolle"
+        ]
+    },
+    "S26": {
+        "title": "ソードアート・オンライン vol.2",
+        "slugs": [
+            "sao2.0"
+        ]
+    },
+    "S27": {
+        "title": "キルラキル",
+        "slugs": [
+            "kill"
+        ]
+    },
+    "S28": {
+        "title": "クレヨンしんちゃん",
+        "slugs": [
+            "shinchan"
+        ]
+    },
+    "S29": {
+        "title": "初音ミク -Project DIVA- f 2nd",
+        "slugs": [
+            "miku2.0"
+        ]
+    },
+    "S30": {
+        "title": "劇場版「THE IDOLM@STER MOVIE 輝きの向こう側へ！」",
+        "slugs": [
+            "imm"
+        ]
+    },
+    "S31": {
+        "title": "艦隊これくしょん -艦これ- 第二艦隊",
+        "slugs": [
+            "kancolle2.0"
+        ]
+    },
+    "S32": {
+        "title": "テラフォーマーズ",
+        "slugs": [
+            "tf"
+        ]
+    },
+    "S33": {
+        "title": "探偵オペラ ミルキィホームズ セカンドステージエディション",
+        "slugs": [
+            "tmh2nd"
+        ]
+    },
+    "S34": {
+        "title": "Fate/stay night [Unlimited Blade Works]",
+        "slugs": [
+            "fsubw"
+        ]
+    },
+    "S35": {
+        "title": "進撃の巨人",
+        "slugs": [
+            "aot"
+        ]
+    },
+    "S36": {
+        "title": "Fate/stay night [Unlimited Blade Works] Vol.II",
+        "slugs": [
+            "fsubw2.0"
+        ]
+    },
+    "S37": {
+        "title": "スクールガールストライカーズ",
+        "slugs": [
+            "sgs"
+        ]
+    },
+    "S38": {
+        "title": "ぷよぷよ",
+        "slugs": [
+            "puyopuyo"
+        ]
+    },
+    "S39": {
+        "title": "<物語>シリーズ セカンドシーズン",
+        "slugs": [
+            "monogatari2nd"
+        ]
+    },
+    "S40": {
+        "title": "Fate/kaleid liner プリズマ☆イリヤ ツヴァイ ヘルツ！",
+        "slugs": [
+            "fpi2.0helz"
+        ]
+    },
+    "S41": {
+        "title": "おそ松さん",
+        "slugs": [
+            "oms"
+        ]
+    },
+    "S42": {
+        "title": "艦隊これくしょん -艦これ- 到着！欧州からの増派艦隊",
+        "slugs": [
+            "kancolle3.0"
+        ]
+    },
+    "S43": {
+        "title": "アクセル・ワールド -インフィニット・バースト-",
+        "slugs": [
+            "awib"
+        ]
+    },
+    "S44": {
+        "title": "キズナイーバー",
+        "slugs": [
+            "kiznaiver"
+        ]
+    },
+    "S45": {
+        "title": "ペルソナ5",
+        "slugs": [
+            "p5"
+        ]
+    },
+    "S46": {
+        "title": "Re：ゼロから始める異世界生活",
+        "slugs": [
+            "rz"
+        ]
+    },
+    "S47": {
+        "title": "ソードアート・オンライン Re：Edit",
+        "slugs": [
+            "saore"
+        ]
+    },
+    "S48": {
+        "title": "チェインクロニクル 〜ヘクセイタスの閃〜",
+        "slugs": [
+            "chain"
+        ]
+    },
+    "S49": {
+        "title": "STAR WARS",
+        "slugs": [
+            "starwars",
+            "starwars2.0"
+        ]
+    },
+    "S50": {
+        "title": "進撃の巨人 Vol.2",
+        "slugs": [
+            "aot2.0"
+        ]
+    },
+    "S51": {
+        "title": "劇場版 ソードアート・オンライン -オーディナル・スケール-",
+        "slugs": [
+            "saoos"
+        ]
+    },
+    "S52": {
+        "title": "天元突破グレンラガン",
+        "slugs": [
+            "gurren"
+        ]
+    },
+    "S53": {
+        "title": "Fate/Apocrypha",
+        "slugs": [
+            "fapo"
+        ]
+    },
+    "S54": {
+        "title": "アニメーション映画『GODZILLA』TD+",
+        "slugs": [
+            "godzilla"
+        ]
+    },
+    "S55": {
+        "title": "Re：ゼロから始める異世界生活Vol.2",
+        "slugs": [
+            "rz2.0"
+        ]
+    },
+    "S56": {
+        "title": "少女☆歌劇 レヴュースタァライト",
+        "slugs": [
+            "rsl"
+        ]
+    },
+    "S57": {
+        "title": "ダーリン・イン・ザ・フランキス",
+        "slugs": [
+            "darlifra"
+        ]
+    },
+    "S58": {
+        "title": "ノーゲーム・ノーライフ",
+        "slugs": [
+            "ngl"
+        ]
+    },
+    "S59": {
+        "title": "ソードアート・オンライン オルタナティブ ガンゲイル・オンライン",
+        "slugs": [
+            "ggo"
+        ]
+    },
+    "S60": {
+        "title": "STEINS;GATE",
+        "slugs": [
+            "stg"
+        ]
+    },
+    "S61": {
+        "title": "アイドルマスター ミリオンライブ!",
+        "slugs": [
+            "ims"
+        ]
+    },
+    "S62": {
+        "title": "オーバーロード",
+        "slugs": [
+            "ovl"
+        ]
+    },
+    "S63": {
+        "title": "ゴブリンスレイヤー",
+        "slugs": [
+            "gbs"
+        ]
+    },
+    "S64": {
+        "title": "劇場版「Fate/stay night [Heaven’s Feel]」",
+        "slugs": [
+            "fshf"
+        ]
+    },
+    "S65": {
+        "title": "ソードアート・オンライン アリシゼーション",
+        "slugs": [
+            "saoaz"
+        ]
+    },
+    "S66": {
+        "title": "ジョジョの奇妙な冒険 黄金の風",
+        "slugs": [
+            "jj"
+        ]
+    },
+    "S67": {
+        "title": "艦隊これくしょん -艦これ-5th Phase",
+        "slugs": [
+            "kancolle4.0"
+        ]
+    },
+    "S68": {
+        "title": "Re:ゼロから始める異世界生活 Memory Snow",
+        "slugs": [
+            "rz3.0"
+        ]
+    },
+    "S69": {
+        "title": "少女☆歌劇 レヴュースタァライト -Re LIVE-",
+        "slugs": [
+            "rsl2.0"
+        ]
+    },
+    "S70": {
+        "title": "転生したらスライムだった件",
+        "slugs": [
+            "tsk"
+        ]
+    },
+    "S71": {
+        "title": "ソードアート・オンライン 10th Anniversary",
+        "slugs": [
+            "sao10th"
+        ]
+    },
+    "S72": {
+        "title": "グリザイアの果実",
+        "slugs": [
+            "gri"
+        ]
+    },
+    "S73": {
+        "title": "新サクラ大戦",
+        "slugs": [
+            "skr"
+        ]
+    },
+    "S74": {
+        "title": "ロストディケイド",
+        "slugs": [
+            "lod"
+        ]
+    },
+    "S75": {
+        "title": "Fate/Grand Order -絶対魔獣戦線バビロニア-",
+        "slugs": [
+            "fgo"
+        ]
+    },
+    "S76": {
+        "title": "アサルトリリィ BOUQUET",
+        "slugs": [
+            "lily"
+        ]
+    },
+    "S77": {
+        "title": "劇場版「Fate/stay night [Heaven’s Feel]」Vol.2",
+        "slugs": [
+            "fshf2.0"
+        ]
+    },
+    "S78": {
+        "title": "痛いのは嫌なので防御力に極振りしたいと思います。",
+        "slugs": [
+            "bfr"
+        ]
+    },
+    "S79": {
+        "title": "かぐや様は告らせたい～天才たちの恋愛頭脳戦～",
+        "slugs": [
+            "kgl"
+        ]
+    },
+    "S80": {
+        "title": "ソードアート・オンライン アリシゼーション Vol.2",
+        "slugs": [
+            "saoaz2.0"
+        ]
+    },
+    "S81": {
+        "title": "ブースターパック「アイドルマスター シャイニーカラーズ」",
+        "slugs": [
+            "isc",
+            "isctd"
+        ]
+    },
+    "S82": {
+        "title": "転生したらスライムだった件 Vol.2",
+        "slugs": [
+            "tsk2.0"
+        ]
+    },
+    "S83": {
+        "title": "無職転生 ～異世界行ったら本気だす～",
+        "slugs": [
+            "mti"
+        ]
+    },
+    "S84": {
+        "title": "グリザイアの果実 Vol.2",
+        "slugs": [
+            "gri2.0"
+        ]
+    },
+    "S85": {
+        "title": "ワールドトリガー",
+        "slugs": [
+            "wtr"
+        ]
+    },
+    "S86": {
+        "title": "D_CIDE TRAUMEREI",
+        "slugs": [
+            "dct"
+        ]
+    },
+    "S87": {
+        "title": "劇場版 Fate/Grand Order -神聖円卓領域キャメロット-",
+        "slugs": [
+            "fgo2.0"
+        ]
+    },
+    "S88": {
+        "title": "ダンジョンに出会いを求めるのは間違っているだろうか",
+        "slugs": [
+            "ddm"
+        ]
+    },
+    "S89": {
+        "title": "Marvel/Card Collection",
+        "slugs": [
+            "mar"
+        ]
+    },
+    "S90": {
+        "title": "アサルトリリィ Vol.2",
+        "slugs": [
+            "lily2.0"
+        ]
+    },
+    "S91": {
+        "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+        "slugs": [
+            "pjs"
+        ]
+    },
+    "S92": {
+        "title": "東京リベンジャーズ",
+        "slugs": [
+            "trv"
+        ]
+    },
+    "S93": {
+        "title": "アイドルマスター ミリオンライブ! Welcome to the New St@ge",
+        "slugs": [
+            "ims2.0"
+        ]
+    },
+    "S94": {
+        "title": "PIXAR CHARACTERS",
+        "slugs": [
+            "pxr"
+        ]
+    },
+    "S95": {
+        "title": "かぐや様は告らせたい？～天才たちの恋愛頭脳戦～",
+        "slugs": [
+            "kgl2.0"
+        ]
+    },
+    "S96": {
+        "title": "チェンソーマン",
+        "slugs": [
+            "csm"
+        ]
+    },
+    "S97": {
+        "title": "D4DJ Groovy Mix",
+        "slugs": [
+            "d4dj"
+        ]
+    },
+    "S98": {
+        "title": "劇場版 少女☆歌劇 レヴュースタァライト",
+        "slugs": [
+            "rsl3.0"
+        ]
+    },
+    "S99": {
+        "title": "オーバーロード Vol.2",
+        "slugs": [
+            "ovl2.0"
+        ]
+    },
+    "S100": {
+        "title": "アニメ ソードアート・オンライン 10th Anniversary",
+        "slugs": [
+            "sao10th2.0"
+        ]
+    },
+    "S101": {
+        "title": "転生したらスライムだった件 Vol.3",
+        "slugs": [
+            "tsk3.0"
+        ]
+    },
+    "S102": {
+        "title": "アズールレーン",
+        "slugs": [
+            "azl"
+        ]
+    },
+    "S103": {
+        "title": "ありふれた職業で世界最強",
+        "slugs": [
+            "ari"
+        ]
+    },
+    "S104": {
+        "title": "Disney100",
+        "slugs": [
+            "disney"
+        ]
+    },
+    "S105": {
+        "title": "パズル＆ドラゴンズ",
+        "slugs": [
+            "pad"
+        ]
+    },
+    "S106": {
+        "title": "SPY×FAMILY",
+        "slugs": [
+            "spy"
+        ]
+    },
+    "S107": {
+        "title": "【推しの子】",
+        "slugs": [
+            "osk"
+        ]
+    },
+    "S108": {
+        "title": "葬送のフリーレン",
+        "slugs": [
+            "sfn"
+        ]
+    },
+    "S109": {
+        "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.2",
+        "slugs": [
+            "pjs2.0"
+        ]
+    },
+    "S110": {
+        "title": "アイドルマスター シャイニーカラーズ Shine More!",
+        "slugs": [
+            "isc2.0"
+        ]
+    },
+    "S111": {
+        "title": "Disney ミラー・ウォリアーズ",
+        "slugs": [
+            "mr"
+        ]
+    },
+    "S112": {
+        "title": "グリザイア：ファントムトリガー",
+        "slugs": [
+            "gri3.0"
+        ]
+    },
+    "S113": {
+        "title": "MARVEL Vol.2",
+        "slugs": [
+            "mar2.0"
+        ]
+    },
+    "S114": {
+        "title": "映画クレヨンしんちゃん",
+        "slugs": [
+            "shinchan2.0"
+        ]
+    },
+    "S115": {
+        "title": "るろうに剣心 －明治剣客浪漫譚－",
+        "slugs": [
+            "rkn"
+        ]
+    },
+    "S116": {
+        "title": "Re:ゼロから始める異世界生活Vol.3",
+        "slugs": [
+            "rz4.0"
+        ]
+    },
+    "S117": {
+        "title": "勝利の女神：NIKKE",
+        "slugs": [
+            "nik"
+        ]
+    },
+    "S118": {
+        "title": "TVアニメ『ダンダダン』",
+        "slugs": [
+            "ddd"
+        ]
+    },
+    "S119": {
+        "title": "アズールレーン Vol.2",
+        "slugs": [
+            "azl2.0"
+        ]
+    },
+    "S120": {
+        "title": "FAIRY TAIL 100年クエスト",
+        "slugs": [
+            "ft2.0"
+        ]
+    },
+    "S121": {
+        "title": "【推しの子】Vol.2",
+        "slugs": [
+            "osk2.0"
+        ]
+    },
+    "S122": {
+        "title": "Toy Story 30YEARS＆BEYOND",
+        "slugs": [
+            "pxr2.0"
+        ]
+    },
+    "S123": {
+        "title": "怪獣８号",
+        "slugs": [
+            "kj8"
+        ]
+    },
+    "S124": {
+        "title": "MARVEL Vol.3 [MARVEL STUDIOS]",
+        "slugs": [
+            "mar3.0"
+        ]
+    },
+    "S125": {
+        "title": "プロジェクトセカイ カラフルステージ！ feat. 初音ミク Vol.3",
+        "slugs": [
+            "pjs3.0"
+        ]
+    },
+    "S126": {
+        "title": "『テイルズ オブ』シリーズ",
+        "slugs": [
+            "tal"
+        ]
+    },
+    "S127": {
+        "title": "アサルトリリィ Last Bullet",
+        "slugs": [
+            "lily3.0"
+        ]
+    },
+    "S128": {
+        "title": "葬送のフリーレン 新装版",
+        "slugs": [
+            "sfnre"
+        ]
+    },
+    "S129": {
+        "title": "TVアニメ『ダンダダン』Vol.2",
+        "slugs": [
+            "ddd2.0"
+        ]
+    },
+    "S130": {
+        "title": "東方Project～ Black and White Lotus Land.",
+        "slugs": [
+            "thp"
+        ]
+    },
+    "S131": {
+        "title": "GA文庫",
+        "slugs": [
+            "ga"
+        ]
+    },
+    "S132": {
+        "title": "Re:ゼロから始める異世界生活Vol.4",
+        "slugs": [
+            "rz5.0"
+        ]
+    },
+    "S133": {
+        "title": "【推しの子】Vol.3",
+        "slugs": [
+            "osk3.0"
+        ]
+    },
+    "S134": {
+        "title": "グランブルーファンタジー",
+        "slugs": [
+            "gbf"
+        ]
+    },
+    "S135": {
+        "title": "勝利の女神：NIKKE Vol.2",
+        "slugs": [
+            "nik2.0"
+        ]
+    },
+    "S136": {
+        "title": "葬送のフリーレン Vol.2",
+        "slugs": [
+            "sfn2.0"
+        ]
+    },
+    "S137": {
+        "title": "魔法少女ノ魔女裁判",
+        "slugs": [
+            "mjs"
+        ]
+    },
+    "S138": {
+        "title": "Persona 30th Anniversary",
+        "slugs": [
+            "p30th"
+        ]
+    },
+    "SC01": {
+        "title": "ヴァイスシュヴァルツクロニクル ペルソナ3",
+        "slugs": [
+            "p3chronicle"
+        ]
+    },
+    "SE01": {
+        "title": "ペルソナ4 Extra",
+        "slugs": [
+            "p4ext"
+        ]
+    },
+    "SE02": {
+        "title": "CANAAN Extra",
+        "slugs": [
+            "ca"
+        ]
+    },
+    "SE03": {
+        "title": "Fate/hollow ataraxia Extra",
+        "slugs": [
+            "fh"
+        ]
+    },
+    "SE04": {
+        "title": "THE IDOLM@STER Deary Stars Extra",
+        "slugs": [
+            "imd"
+        ]
+    },
+    "SE05": {
+        "title": "TVアニメ 戦国BASARA弐 Extra",
+        "slugs": [
+            "sbext1.0"
+        ]
+    },
+    "SE06": {
+        "title": "ブラック★ロックシューター Extra",
+        "slugs": [
+            "brext1.0"
+        ]
+    },
+    "SE07": {
+        "title": "刀語 Extra",
+        "slugs": [
+            "katanaext"
+        ]
+    },
+    "SE08": {
+        "title": "魔界戦記ディスガイア4 Extra",
+        "slugs": [
+            "dgext1.0"
+        ]
+    },
+    "SE09": {
+        "title": "探偵オペラ ミルキィホームズ 怪盗帝国の逆襲 Extra",
+        "slugs": [
+            "tmhext"
+        ]
+    },
+    "SE10": {
+        "title": "FAIRY TAIL Extra",
+        "slugs": [
+            "ftext1.0"
+        ]
+    },
+    "SE11": {
+        "title": "探偵オペラ ミルキィホームズ G4の反撃 Extra",
+        "slugs": [
+            "tmhext2.0"
+        ]
+    },
+    "SE12": {
+        "title": "TVアニメ「ペルソナ4」 Extra",
+        "slugs": [
+            "animep4ext1.0",
+            "animep4"
+        ]
+    },
+    "SE13": {
+        "title": "Fate/Zero Extra",
+        "slugs": [
+            "fzext"
+        ]
+    },
+    "SE14": {
+        "title": "PSYCHO-PASS Extra",
+        "slugs": [
+            "ppext"
+        ]
+    },
+    "SE15": {
+        "title": "P4U Extra",
+        "slugs": [
+            "p4uext1.0"
+        ]
+    },
+    "SE16": {
+        "title": "TVアニメ「デビルサバイバー2」 Extra",
+        "slugs": [
+            "ds2ext"
+        ]
+    },
+    "SE17": {
+        "title": "ディスガイアD2 Extra",
+        "slugs": [
+            "dgd2ext"
+        ]
+    },
+    "SE18": {
+        "title": "Fate/kaleid liner プリズマ☆イリヤ Extra",
+        "slugs": [
+            "fpi"
+        ]
+    },
+    "SE19": {
+        "title": "うーさーのその日暮らし",
+        "slugs": [
+            "woo"
+        ]
+    },
+    "SE20": {
+        "title": "ログ・ホライズン Extra",
+        "slugs": [
+            "logho"
+        ]
+    },
+    "SE21": {
+        "title": "ペルソナQ シャドウ オブ ザ ラビリンス Extra",
+        "slugs": [
+            "pqext"
+        ]
+    },
+    "SE22": {
+        "title": "超爆裂異次元メンコバトル ギガントシューターつかさ Extra",
+        "slugs": [
+            "gstext"
+        ]
+    },
+    "SE23": {
+        "title": "ソードアート・オンラインII Extra",
+        "slugs": [
+            "sao2ext"
+        ]
+    },
+    "SE24": {
+        "title": "Fate/kaleid liner プリズマ☆イリヤ ツヴァイ! Extra",
+        "slugs": [
+            "fpi2.0"
+        ]
+    },
+    "SE25": {
+        "title": "シャイニング・レゾナンス Extra",
+        "slugs": [
+            "sre"
+        ]
+    },
+    "SE26": {
+        "title": "ソードアート・オンラインII Vol.2 Extra",
+        "slugs": [
+            "sao2ext2.0"
+        ]
+    },
+    "SE27": {
+        "title": "アイドルマスター ミニキャラパック 『765pro』 Extra",
+        "slugs": [
+            "im765proext"
+        ]
+    },
+    "SE28": {
+        "title": "艦隊これくしょん -艦これ- 深海棲艦見ゆ Extra",
+        "slugs": [
+            "kancolleext"
+        ]
+    },
+    "SE29": {
+        "title": "劇場版 探偵オペラ ミルキィホームズ 〜逆襲のミルキィホームズ〜 Extra",
+        "slugs": [
+            "tmhmovie"
+        ]
+    },
+    "SE30": {
+        "title": "境界のRINNE Extra",
+        "slugs": [
+            "rinneext"
+        ]
+    },
+    "SE31": {
+        "title": "Fate/kaleid liner プリズマ☆イリヤ ドライ!! Extra",
+        "slugs": [
+            "fpi3.0"
+        ]
+    },
+    "SE32": {
+        "title": "初音ミク -Project DIVA- X HD Extra",
+        "slugs": [
+            "mikuext1.0"
+        ]
+    },
+    "SE33": {
+        "title": "アニメーション映画『GODZILLA』Extra",
+        "slugs": [
+            "godzillaext1.0"
+        ]
+    },
+    "SE34": {
+        "title": "ブシロード スリーブコレクションエクストラ 探偵オペラ ミルキィホームズ",
+        "slugs": [
+            "tmhext3.0"
+        ]
+    },
+    "SE35": {
+        "title": "Re:ゼロから始める異世界生活 氷結の絆 Extra",
+        "slugs": [
+            "rzext1.0"
+        ]
+    },
+    "SE36": {
+        "title": "Fate/kaleid liner Prisma☆Illya プリズマ☆ファンタズム Extra",
+        "slugs": [
+            "fpi4.0"
+        ]
+    },
+    "SE37": {
+        "title": "ポートレートブースター アサルトリリィ Last Bullet",
+        "slugs": [
+            "lilystageext"
+        ]
+    },
+    "SE38": {
+        "title": "ポートレートブースター 少女☆歌劇 レヴュースタァライト -The LIVE エーデル- Delight",
+        "slugs": [
+            "rslstageext"
+        ]
+    },
+    "SE39": {
+        "title": "プレミアムブースター STAR WARS",
+        "slugs": [
+            "starwarspb"
+        ]
+    },
+    "SE40": {
+        "title": "プレミアムブースター MARVEL",
+        "slugs": [
+            "marpb"
+        ]
+    },
+    "SE41": {
+        "title": "プレミアムブースター ジョジョの奇妙な冒険 スターダストクルセイダース",
+        "slugs": [
+            "jjpbsdc"
+        ]
+    },
+    "SE42": {
+        "title": "プレミアムブースター ジョジョの奇妙な冒険 ストーンオーシャン",
+        "slugs": [
+            "jjpbso"
+        ]
+    },
+    "SE43": {
+        "title": "プレミアムブースター THE KING OF FIGHTERS",
+        "slugs": [
+            "kfpb"
+        ]
+    },
+    "SE44": {
+        "title": "リアセカイ",
+        "slugs": [
+            "rskext"
+        ]
+    },
+    "SE45": {
+        "title": "マクロスΔ",
+        "slugs": [
+            "mdepb"
+        ]
+    },
+    "SE46": {
+        "title": "プレミアムブースター ペルソナ３ リロード",
+        "slugs": [
+            "p3rpb"
+        ]
+    },
+    "SE47": {
+        "title": "プレミアムブースター STAR WARS Vol.2",
+        "slugs": [
+            "starwarspb2.0"
+        ]
+    },
+    "SE48": {
+        "title": "プレミアムブースター ガールズバンドクライ",
+        "slugs": [
+            "gcrpb"
+        ]
+    },
+    "SE49": {
+        "title": "コレクションパック プロジェクトセカイ カラフルステージ！ feat. 初音ミク",
+        "slugs": [
+            "pjsext"
+        ]
+    },
+    "SE50": {
+        "title": "ソードアート・オンライン オルタナティブ ガンゲイル・オンラインII Extra",
+        "slugs": [
+            "ggoext"
+        ]
+    },
+    "SE51": {
+        "title": "劇場版「オーバーロード」聖王国編 Extra",
+        "slugs": [
+            "ovlext"
+        ]
+    },
+    "SE52": {
+        "title": "プレミアムブースター アイドルマスター 765PRO ALLSTARS",
+        "slugs": [
+            "impb"
+        ]
+    },
+    "SE53": {
+        "title": "プレミアムブースター アイドルマスター シャイニーカラーズ",
+        "slugs": [
+            "iscpb"
+        ]
+    },
+    "SE54": {
+        "title": "プレミアムブースター 原作 オーバーロード",
+        "slugs": [
+            "ovlpb"
+        ]
+    },
+    "SE55": {
+        "title": "プレミアムブースター アイドルマスター ミリオンライブ!",
+        "slugs": [
+            "imspb"
+        ]
+    },
+    "SJ01": {
+        "title": "ミルキィホームズファンファンパーリーパック♪ Extra",
+        "slugs": [
+            "tmhffpp"
+        ]
+    },
+    "SP01": {
+        "title": "パワーアップセット アイドルマスター",
+        "slugs": [
+            "impset"
+        ]
+    },
+    "SP02": {
+        "title": "パワーアップセット ログ・ホライズン",
+        "slugs": [
+            "loghopset"
+        ]
+    },
+    "SP03": {
+        "title": "パワーアップセット キルラキル",
+        "slugs": [
+            "killpset"
+        ]
+    },
+    "W01": {
+        "title": "D.C./D.C.II",
+        "slugs": [
+            "dc",
+            "dcext1.0"
+        ]
+    },
+    "W02": {
+        "title": "リトルバスターズ!",
+        "slugs": [
+            "lb",
+            "lbext1.0"
+        ]
+    },
+    "W03": {
+        "title": "ゼロの使い魔",
+        "slugs": [
+            "zm"
+        ]
+    },
+    "W04": {
+        "title": "リリカルなのはStrikerS",
+        "slugs": [
+            "ns"
+        ]
+    },
+    "W05": {
+        "title": "らき☆すた",
+        "slugs": [
+            "ls"
+        ]
+    },
+    "W06": {
+        "title": "リトルバスターズ!エクスタシー",
+        "slugs": [
+            "lbe"
+        ]
+    },
+    "W07": {
+        "title": "Phantom",
+        "slugs": [
+            "pr"
+        ]
+    },
+    "W08": {
+        "title": "涼宮ハルヒの憂鬱",
+        "slugs": [
+            "sh"
+        ]
+    },
+    "W09": {
+        "title": "D.C./D.C.II プラスコミュニケーション",
+        "slugs": [
+            "dcpc"
+        ]
+    },
+    "W10": {
+        "title": "禁書目録＆超電磁砲",
+        "slugs": [
+            "ir"
+        ]
+    },
+    "W11": {
+        "title": "AngelBeats!&クドわふたー",
+        "slugs": [
+            "ab"
+        ]
+    },
+    "W12": {
+        "title": "リリカルなのは A’s",
+        "slugs": [
+            "nsa"
+        ]
+    },
+    "W13": {
+        "title": "禁書目録II＆超電磁砲",
+        "slugs": [
+            "ir2.0"
+        ]
+    },
+    "W14": {
+        "title": "灼眼のシャナ",
+        "slugs": [
+            "ss"
+        ]
+    },
+    "W15": {
+        "title": "Rewrite",
+        "slugs": [
+            "rw"
+        ]
+    },
+    "W16": {
+        "title": "ロボティクス・ノーツ",
+        "slugs": [
+            "robono"
+        ]
+    },
+    "W17": {
+        "title": "魔法少女まどかマギカ",
+        "slugs": [
+            "magica"
+        ]
+    },
+    "W18": {
+        "title": "D.C.III",
+        "slugs": [
+            "dc3"
+        ]
+    },
+    "W19": {
+        "title": "戦姫絶唱シンフォギア",
+        "slugs": [
+            "symphogear"
+        ]
+    },
+    "W20": {
+        "title": "Rewrite Harvest festa!",
+        "slugs": [
+            "rwhf"
+        ]
+    },
+    "W21": {
+        "title": "アニメ リトルバスターズ!",
+        "slugs": [
+            "animelb"
+        ]
+    },
+    "W22": {
+        "title": "ビビッドレッド・オペレーション",
+        "slugs": [
+            "vivid"
+        ]
+    },
+    "W23": {
+        "title": "D.C. 10thアニバーサリーミックス",
+        "slugs": [
+            "dc10th"
+        ]
+    },
+    "W24": {
+        "title": "ラブライブ！",
+        "slugs": [
+            "lovelive"
+        ]
+    },
+    "W25": {
+        "title": "リリカルなのは The MOVIE 2nd A’s",
+        "slugs": [
+            "nsm2"
+        ]
+    },
+    "W26": {
+        "title": "とある科学の超電磁砲S",
+        "slugs": [
+            "irs"
+        ]
+    },
+    "W27": {
+        "title": "戦姫絶唱シンフォギアG",
+        "slugs": [
+            "symphogearg"
+        ]
+    },
+    "W28": {
+        "title": "ラブライブ！ feat.スクールアイドルフェスティバル",
+        "slugs": [
+            "lovelivesif"
+        ]
+    },
+    "W29": {
+        "title": "幻影ヲ駆ケル太陽",
+        "slugs": [
+            "genei"
+        ]
+    },
+    "W30": {
+        "title": "ニセコイ",
+        "slugs": [
+            "nisekoi",
+            "promo"
+        ]
+    },
+    "W31": {
+        "title": "Angel Beats! Re: Edit",
+        "slugs": [
+            "abre"
+        ]
+    },
+    "W32": {
+        "title": "リリカルなのは The MOVIE 1st＆2nd A’s",
+        "slugs": [
+            "nsm1m2"
+        ]
+    },
+    "W33": {
+        "title": "ガールフレンド（仮）",
+        "slugs": [
+            "gf",
+            "gf2.0"
+        ]
+    },
+    "W34": {
+        "title": "ラブライブ！Vol.2",
+        "slugs": [
+            "lovelive2.0"
+        ]
+    },
+    "W35": {
+        "title": "劇場版 魔法少女まどか☆マギカ[新編]叛逆の物語",
+        "slugs": [
+            "magicamv"
+        ]
+    },
+    "W36": {
+        "title": "ラブライブ！ feat.スクールアイドルフェスティバル Vol.2",
+        "slugs": [
+            "lovelivesif2.0"
+        ]
+    },
+    "W37": {
+        "title": "To LOVEる -とらぶる- ダークネス 2nd",
+        "slugs": [
+            "tld2nd"
+        ]
+    },
+    "W38": {
+        "title": "ガールフレンド（仮） Vol.2",
+        "slugs": [
+            "gf2.0"
+        ]
+    },
+    "W39": {
+        "title": "戦姫絶唱シンフォギアGX",
+        "slugs": [
+            "symphogeargx"
+        ]
+    },
+    "W40": {
+        "title": "Charlotte",
+        "slugs": [
+            "charlotte1.0"
+        ]
+    },
+    "W41": {
+        "title": "アイドルマスター シンデレラガールズ",
+        "slugs": [
+            "imc"
+        ]
+    },
+    "W42": {
+        "title": "To LOVEる -とらぶる- ダークネス 2nd Vol.2",
+        "slugs": [
+            "tld2nd2.0"
+        ]
+    },
+    "W43": {
+        "title": "アイドルマスター シンデレラガールズ 2nd SEASON",
+        "slugs": [
+            "imc2nd"
+        ]
+    },
+    "W44": {
+        "title": "ご注文はうさぎですか？？",
+        "slugs": [
+            "gochiusa"
+        ]
+    },
+    "W45": {
+        "title": "ラブライブ！サンシャイン!!",
+        "slugs": [
+            "lovelivess"
+        ]
+    },
+    "W46": {
+        "title": "「D.S. -Dal Segno-」＆「D.C.III With You 〜ダ・カーポIII〜 ウィズユー」",
+        "slugs": [
+            "dsdc"
+        ]
+    },
+    "W47": {
+        "title": "BanG Dream!",
+        "slugs": [
+            "bd"
+        ]
+    },
+    "W48": {
+        "title": "TVアニメ「Rewrite」",
+        "slugs": [
+            "rwanime"
+        ]
+    },
+    "W49": {
+        "title": "この素晴らしい世界に祝福を！",
+        "slugs": [
+            "konosuba"
+        ]
+    },
+    "W50": {
+        "title": "ViVid Strike!",
+        "slugs": [
+            "vvs"
+        ]
+    },
+    "W51": {
+        "title": "けものフレンズ",
+        "slugs": [
+            "kmn"
+        ]
+    },
+    "W52": {
+        "title": "戦姫絶唱シンフォギアXD UNLIMITED",
+        "slugs": [
+            "symphogearxd"
+        ]
+    },
+    "W53": {
+        "title": "ラブライブ！サンシャイン!!Vol.2",
+        "slugs": [
+            "lovelivess2.0"
+        ]
+    },
+    "W54": {
+        "title": "バンドリ！ ガールズバンドパーティ！",
+        "slugs": [
+            "bd2.0",
+            "bd2.0td",
+            "bd3.0"
+        ]
+    },
+    "W55": {
+        "title": "この素晴らしい世界に祝福を！ 2",
+        "slugs": [
+            "konosuba2.0"
+        ]
+    },
+    "W56": {
+        "title": "冴えない彼女の育てかた",
+        "slugs": [
+            "saekano"
+        ]
+    },
+    "W57": {
+        "title": "ご注文はうさぎですか?? ～Dear My Sister～",
+        "slugs": [
+            "gochiusadms"
+        ]
+    },
+    "W58": {
+        "title": "魔法少女リリカルなのは Reflection",
+        "slugs": [
+            "nsr"
+        ]
+    },
+    "W59": {
+        "title": "マギアレコード 魔法少女まどか☆マギカ外伝",
+        "slugs": [
+            "magicamagireco"
+        ]
+    },
+    "W60": {
+        "title": "Summer Pockets",
+        "slugs": [
+            "smp"
+        ]
+    },
+    "W61": {
+        "title": "ゆらぎ荘の幽奈さん",
+        "slugs": [
+            "yys"
+        ]
+    },
+    "W62": {
+        "title": "角川スニーカー文庫",
+        "slugs": [
+            "kadokawas"
+        ]
+    },
+    "W63": {
+        "title": "バンドリ！ ガールズバンドパーティ! Vol.2",
+        "slugs": [
+            "bd3.0"
+        ]
+    },
+    "W64": {
+        "title": "青春ブタ野郎はバニーガール先輩の夢を見ない",
+        "slugs": [
+            "sby"
+        ]
+    },
+    "W65": {
+        "title": "富士見ファンタジア文庫",
+        "slugs": [
+            "fujimif"
+        ]
+    },
+    "W66": {
+        "title": "カードキャプターさくら クリアカード編",
+        "slugs": [
+            "ccs"
+        ]
+    },
+    "W67": {
+        "title": "魔法少女リリカルなのは Detonation",
+        "slugs": [
+            "nsd"
+        ]
+    },
+    "W68": {
+        "title": "ラブライブ！ feat.スクールアイドルフェスティバル Vol.3～6th Anniversary～",
+        "slugs": [
+            "lovelivesif3.0"
+        ]
+    },
+    "W69": {
+        "title": "ラブライブ！サンシャイン!! feat.スクールアイドルフェスティバル～6th Anniversary～",
+        "slugs": [
+            "lovelivesssif"
+        ]
+    },
+    "W70": {
+        "title": "戦姫絶唱シンフォギアAXZ",
+        "slugs": [
+            "symphogearaxz"
+        ]
+    },
+    "W71": {
+        "title": "冴えない彼女の育てかた♭",
+        "slugs": [
+            "saekano2.0"
+        ]
+    },
+    "W72": {
+        "title": "戦姫絶唱シンフォギアXD UNLIMITED EXTEND",
+        "slugs": [
+            "symphogearxded"
+        ]
+    },
+    "W73": {
+        "title": "BanG Dream!Vol.2",
+        "slugs": [
+            "bd4.0"
+        ]
+    },
+    "W75": {
+        "title": "この素晴らしい世界に祝福を！ Re:Edit",
+        "slugs": [
+            "konosubare"
+        ]
+    },
+    "W76": {
+        "title": "映画 この素晴らしい世界に祝福を！紅伝説",
+        "slugs": [
+            "konosuba3.0"
+        ]
+    },
+    "W77": {
+        "title": "青春ブタ野郎はゆめみる少女の夢を見ない",
+        "slugs": [
+            "sby2.0"
+        ]
+    },
+    "W78": {
+        "title": "Key 20th Anniversary",
+        "slugs": [
+            "key20th"
+        ]
+    },
+    "W79": {
+        "title": "デート・ア・ライブ",
+        "slugs": [
+            "dal"
+        ]
+    },
+    "W80": {
+        "title": "TVアニメ「マギアレコード 魔法少女まどか☆マギカ外伝」",
+        "slugs": [
+            "magicamagireco2.0"
+        ]
+    },
+    "W81": {
+        "title": "サーカス 20th Anniversary",
+        "slugs": [
+            "dc20th"
+        ]
+    },
+    "W82": {
+        "title": "Summer Pockets REFLECTION BLUE",
+        "slugs": [
+            "smp2.0"
+        ]
+    },
+    "W83": {
+        "title": "五等分の花嫁",
+        "slugs": [
+            "5hy"
+        ]
+    },
+    "W84": {
+        "title": "アニメ プリンセスコネクト！Re:Dive",
+        "slugs": [
+            "prd"
+        ]
+    },
+    "W85": {
+        "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会 feat.スクールアイドルフェスティバル ALL STARS",
+        "slugs": [
+            "lovelivenj"
+        ]
+    },
+    "W86": {
+        "title": "彼女、お借りします",
+        "slugs": [
+            "knk"
+        ]
+    },
+    "W87": {
+        "title": "神様になった日",
+        "slugs": [
+            "dbg"
+        ]
+    },
+    "W88": {
+        "title": "ご注文はうさぎですか？ BLOOM",
+        "slugs": [
+            "gochiusabloom"
+        ]
+    },
+    "W89": {
+        "title": "戦姫絶唱シンフォギアXV",
+        "slugs": [
+            "symphogearxv"
+        ]
+    },
+    "W90": {
+        "title": "五等分の花嫁∬",
+        "slugs": [
+            "5hy2.0"
+        ]
+    },
+    "W91": {
+        "title": "ブースターパック ホロライブプロダクション",
+        "slugs": [
+            "hol",
+            "holtd"
+        ]
+    },
+    "W92": {
+        "title": "ラブライブ！スーパースター!!",
+        "slugs": [
+            "lovelivesp"
+        ]
+    },
+    "W93": {
+        "title": "ゾンビランドサガ リベンジ",
+        "slugs": [
+            "zls"
+        ]
+    },
+    "W94": {
+        "title": "ご注文はうさぎですか？ Re:Edit",
+        "slugs": [
+            "gochiusare"
+        ]
+    },
+    "W95": {
+        "title": "バンドリ！ ガールズバンドパーティ！ 5th Anniversary",
+        "slugs": [
+            "bd5th"
+        ]
+    },
+    "W96": {
+        "title": "小林さんちのメイドラゴン",
+        "slugs": [
+            "kmd"
+        ]
+    },
+    "W97": {
+        "title": "ラブライブ！虹ヶ咲学園スクールアイドル同好会",
+        "slugs": [
+            "lovelivenj2.0"
+        ]
+    },
+    "W98": {
+        "title": "冴えない彼女の育てかた Fine",
+        "slugs": [
+            "saekano3.0"
+        ]
+    },
+    "W99": {
+        "title": "デート・ア・ライブ Vol.2",
+        "slugs": [
+            "dal2.0"
+        ]
+    },
+    "W100": {
+        "title": "アニメ プリンセスコネクト！Re:Dive Season 2",
+        "slugs": [
+            "prd2.0"
+        ]
+    },
+    "W101": {
+        "title": "映画「五等分の花嫁」",
+        "slugs": [
+            "5hy3.0"
+        ]
+    },
+    "W102": {
+        "title": "Key all-star",
+        "slugs": [
+            "key2.0"
+        ]
+    },
+    "W103": {
+        "title": "ヘブンバーンズレッド",
+        "slugs": [
+            "hbr"
+        ]
+    },
+    "W104": {
+        "title": "ホロライブプロダクション Vol.2",
+        "slugs": [
+            "hol2.0"
+        ]
+    },
+    "W105": {
+        "title": "リコリス・リコイル",
+        "slugs": [
+            "lrc"
+        ]
+    },
+    "W106": {
+        "title": "ウマ娘 プリティーダービー",
+        "slugs": [
+            "uma"
+        ]
+    },
+    "W107": {
+        "title": "ぼっち・ざ・ろっく！",
+        "slugs": [
+            "btr"
+        ]
+    },
+    "W108": {
+        "title": "アリス・ギア・アイギス Expansion",
+        "slugs": [
+            "ags"
+        ]
+    },
+    "W109": {
+        "title": "ラブライブ！スクールアイドルフェスティバル2",
+        "slugs": [
+            "lsf"
+        ]
+    },
+    "W110": {
+        "title": "あやかしトライアングル",
+        "slugs": [
+            "ayt"
+        ]
+    },
+    "W111": {
+        "title": "幻日のヨハネ -SUNSHINE in the MIRROR-",
+        "slugs": [
+            "yhn"
+        ]
+    },
+    "W112": {
+        "title": "ブルーアーカイブ",
+        "slugs": [
+            "bav"
+        ]
+    },
+    "W113": {
+        "title": "カードキャプターさくら 25th Anniversary",
+        "slugs": [
+            "ccs25th"
+        ]
+    },
+    "W114": {
+        "title": "『青春ブタ野郎』シリーズ",
+        "slugs": [
+            "sby3.0"
+        ]
+    },
+    "W115": {
+        "title": "アイドルマスター シンデレラガールズ Next Twinkle!",
+        "slugs": [
+            "imc3.0"
+        ]
+    },
+    "W116": {
+        "title": "『ゆるキャン△ SEASON３』",
+        "slugs": [
+            "yrc"
+        ]
+    },
+    "W117": {
+        "title": "ヘブンバーンズレッド Vol.2",
+        "slugs": [
+            "hbr2.0"
+        ]
+    },
+    "W118": {
+        "title": "『キャプテン翼』",
+        "slugs": [
+            "ctb"
+        ]
+    },
+    "W119": {
+        "title": "劇場版『ウマ娘 プリティーダービー 新時代の扉』",
+        "slugs": [
+            "uma2.0"
+        ]
+    },
+    "W120": {
+        "title": "富士見ファンタジア文庫 Vol.2",
+        "slugs": [
+            "fujimif2.0"
+        ]
+    },
+    "W121": {
+        "title": "甘神さんちの縁結び",
+        "slugs": [
+            "amg"
+        ]
+    },
+    "W122": {
+        "title": "ラブライブ！蓮ノ空女学院スクールアイドルクラブ feat. Link！Like！ラブライブ！",
+        "slugs": [
+            "lhs"
+        ]
+    },
+    "W123": {
+        "title": "角川スニーカー文庫 Vol.2",
+        "slugs": [
+            "kadokawas2.0"
+        ]
+    },
+    "W124": {
+        "title": "学園アイドルマスター",
+        "slugs": [
+            "gim"
+        ]
+    },
+    "W125": {
+        "title": "MyGO!!!!!×Ave Mujica",
+        "slugs": [
+            "bd5.0"
+        ]
+    },
+    "W126": {
+        "title": "負けヒロインが多すぎる！",
+        "slugs": [
+            "mki"
+        ]
+    },
+    "W127": {
+        "title": "あおぎり高校",
+        "slugs": [
+            "aoh"
+        ]
+    },
+    "W128": {
+        "title": "D.C. Re:tune ～ダ・カーポ～ リチューン",
+        "slugs": [
+            "dcretune"
+        ]
+    },
+    "W129": {
+        "title": "ブルーアーカイブ The Animation",
+        "slugs": [
+            "bav2.0"
+        ]
+    },
+    "W130": {
+        "title": "Summer Pockets REFLECTION BLUE Re:Edit",
+        "slugs": [
+            "smpre"
+        ]
+    },
+    "W131": {
+        "title": "デート・ア・ライブ Vol.3",
+        "slugs": [
+            "dal3.0"
+        ]
+    },
+    "W132": {
+        "title": "彼女、お借りします Vol.2",
+        "slugs": [
+            "knk2.0"
+        ]
+    },
+    "W133": {
+        "title": "きんいろモザイク 15th Anniversary",
+        "slugs": [
+            "kms"
+        ]
+    },
+    "W134": {
+        "title": "アニメ『ウマ娘 シンデレラグレイ』",
+        "slugs": [
+            "uma3.0"
+        ]
+    },
+    "W135": {
+        "title": "BanG Dream! [夢限大みゅーたいぷ]",
+        "slugs": [
+            "bdytd"
+        ]
+    },
+    "W136": {
+        "title": "青春ブタ野郎はサンタクロースの夢を見ない",
+        "slugs": [
+            "sby4.0"
+        ]
+    },
+    "W137": {
+        "title": "TVアニメ『Summer Pockets』",
+        "slugs": [
+            "smp3.0"
+        ]
+    },
+    "W138": {
+        "title": "anemoi",
+        "slugs": [
+            "anm"
+        ]
+    },
+    "W139": {
+        "title": "ブラウンダスト2",
+        "slugs": [
+            "brd"
+        ]
+    },
+    "W140": {
+        "title": "ステラソラ",
+        "slugs": [
+            "sts"
+        ]
+    },
+    "W141": {
+        "title": "ガールズ＆パンツァー",
+        "slugs": [
+            "gup"
+        ]
+    },
+    "WC01": {
+        "title": "ヴァイスシュヴァルツクロニクル D.C./D.C.II",
+        "slugs": [
+            "dcchronicle"
+        ]
+    },
+    "WC02": {
+        "title": "ヴァイスシュヴァルツクロニクル リトルバスターズ！",
+        "slugs": [
+            "lbchronicle"
+        ]
+    },
+    "WE01": {
+        "title": "CLANNAD Vol1 Extra",
+        "slugs": [
+            "clext1.0",
+            "dc"
+        ]
+    },
+    "WE02": {
+        "title": "D.C.II P.C. Extra",
+        "slugs": [
+            "dcext2.0",
+            "dc"
+        ]
+    },
+    "WE03": {
+        "title": "舞-HiME＆舞-乙HiME Vol1 Extra",
+        "slugs": [
+            "mhext1.0",
+            "skext1.0"
+        ]
+    },
+    "WE04": {
+        "title": "CLANNAD Vol2 Extra",
+        "slugs": [
+            "clext2.0"
+        ]
+    },
+    "WE05": {
+        "title": "舞-HiME＆舞-乙HiME Vol2 Extra",
+        "slugs": [
+            "mhext2.0",
+            "skext2.0"
+        ]
+    },
+    "WE06": {
+        "title": "リリカルなのは The MOVIE 1st Extra",
+        "slugs": [
+            "nsm"
+        ]
+    },
+    "WE07": {
+        "title": "CLANNAD Vol3 Extra",
+        "slugs": [
+            "clext3.0"
+        ]
+    },
+    "WE08": {
+        "title": "D.C./D.C.II プラスコミュニケーション Extra",
+        "slugs": [
+            "dcext3.0"
+        ]
+    },
+    "WE09": {
+        "title": "涼宮ハルヒの憂鬱 Extra",
+        "slugs": [
+            "shext"
+        ]
+    },
+    "WE10": {
+        "title": "AngelBeats! vol1 Extra",
+        "slugs": [
+            "abext"
+        ]
+    },
+    "WE11": {
+        "title": "日常",
+        "slugs": [
+            "njext"
+        ]
+    },
+    "WE12": {
+        "title": "DOG DAYS Extra",
+        "slugs": [
+            "ddext1.0"
+        ]
+    },
+    "WE13": {
+        "title": "ゼロの使い魔F Extra",
+        "slugs": [
+            "zmfext",
+            "zmf"
+        ]
+    },
+    "WE14": {
+        "title": "AngelBeats! vol2 Extra",
+        "slugs": [
+            "abext2.0"
+        ]
+    },
+    "WE15": {
+        "title": "灼眼のシャナ Extra",
+        "slugs": [
+            "ssext"
+        ]
+    },
+    "WE16": {
+        "title": "アニメ「D.C.III〜ダ・カーポIII〜」 Extra",
+        "slugs": [
+            "animedcext1.0"
+        ]
+    },
+    "WE17": {
+        "title": "DOG DAYS’Extra",
+        "slugs": [
+            "ddext2.0"
+        ]
+    },
+    "WE18": {
+        "title": "アニメ リトルバスターズ! Refrain Extra",
+        "slugs": [
+            "animelbrext"
+        ]
+    },
+    "WE19": {
+        "title": "ラブライブ！ Extra",
+        "slugs": [
+            "loveliveext"
+        ]
+    },
+    "WE20": {
+        "title": "D.C. サクラサクパック Extra",
+        "slugs": [
+            "dcsakuraext"
+        ]
+    },
+    "WE21": {
+        "title": "リトルバスターズ！ カードミッション Extra",
+        "slugs": [
+            "lbcmext"
+        ]
+    },
+    "WE22": {
+        "title": "ニセコイ: Extra",
+        "slugs": [
+            "nisekoiext"
+        ]
+    },
+    "WE23": {
+        "title": "DOG DAYS”Extra",
+        "slugs": [
+            "ddext3.0"
+        ]
+    },
+    "WE24": {
+        "title": "ラブライブ！ The School Idol Movie Extra",
+        "slugs": [
+            "lovelivesimext"
+        ]
+    },
+    "WE25": {
+        "title": "ラブライブ！ feat.スクールアイドル フェスティバル バラエティセット",
+        "slugs": [
+            "lovelivesifvset"
+        ]
+    },
+    "WE26": {
+        "title": "ご注文はうさぎですか？？ Extra",
+        "slugs": [
+            "gochiusaext"
+        ]
+    },
+    "WE27": {
+        "title": "ラブライブ！サンシャイン!! Extra",
+        "slugs": [
+            "lovelivessext"
+        ]
+    },
+    "WE28": {
+        "title": "「ひなろじ ～from Luck ＆ Logic～」Vol.1 Extra",
+        "slugs": [
+            "hinaext1.0"
+        ]
+    },
+    "WE29": {
+        "title": "「ひなろじ ～from Luck ＆ Logic～」Vol.2 Extra",
+        "slugs": [
+            "hinaext2.0"
+        ]
+    },
+    "WE30": {
+        "title": "ダ・カーポ vs リトルバスターズ!【DC】 Extra",
+        "slugs": [
+            "dcvslbdc",
+            "dcvslblb"
+        ]
+    },
+    "WE31": {
+        "title": "スペシャルパック「バンドリ! ガールズバンドパーティ!」",
+        "slugs": [
+            "bdsp"
+        ]
+    },
+    "WE32": {
+        "title": "プレミアムブースター バンドリ! ガールズバンドパーティ!",
+        "slugs": [
+            "bdpb"
+        ]
+    },
+    "WE33": {
+        "title": "デート・ア・バレット Extra",
+        "slugs": [
+            "dalext1.0"
+        ]
+    },
+    "WE34": {
+        "title": "BanG Dream!「Morfonica×RAISE A SUILEN」 Extra",
+        "slugs": [
+            "bdextmorras"
+        ]
+    },
+    "WE35": {
+        "title": "BanG Dream!「Poppin’Party×Roselia」Extra",
+        "slugs": [
+            "bdextppros"
+        ]
+    },
+    "WE36": {
+        "title": "プレミアムブースター ホロライブプロダクション",
+        "slugs": [
+            "holpb",
+            "dc3stageext"
+        ]
+    },
+    "WE38": {
+        "title": "プレミアムブースター ラブライブ!スクフェスシリーズ感謝祭 2022【LNJ】",
+        "slugs": [
+            "lovelivepblnj",
+            "lovelivepbll",
+            "lovelivepblsp",
+            "lovelivepblss"
+        ]
+    },
+    "WE39": {
+        "title": "プレミアムブースター ラブライブ！スクフェスシリーズ10th Anniversary【LNJ】",
+        "slugs": [
+            "lovelivenjsifpblnj",
+            "lovelivesifpbll",
+            "lovelivesssifpblss",
+            "lsf"
+        ]
+    },
+    "WE40": {
+        "title": "D.C. ～ダ・カーポ～ 20th Anniversary",
+        "slugs": [
+            "dc20thext"
+        ]
+    },
+    "WE41": {
+        "title": "プレミアムブースター 灼眼のシャナ",
+        "slugs": [
+            "sspb"
+        ]
+    },
+    "WE42": {
+        "title": "プレミアムブースター バンドリ！ ガールズバンドパーティ！ Countdown Collection",
+        "slugs": [
+            "bdpb2.0"
+        ]
+    },
+    "WE43": {
+        "title": "プレミアムブースター 五等分の花嫁∽",
+        "slugs": [
+            "5hypb"
+        ]
+    },
+    "WE44": {
+        "title": "プレミアムブースター ホロライブプロダクション Summer Collection",
+        "slugs": [
+            "holpb2.0"
+        ]
+    },
+    "WE45": {
+        "title": "プレミアムセット ホロライブプロダクション feat.ヴァイスシュヴァルツアンバサダー",
+        "slugs": [
+            "holtd2.0"
+        ]
+    },
+    "WE46": {
+        "title": "プレミアムブースター TVアニメ「ご注文はうさぎですか？」10th Anniversary",
+        "slugs": [
+            "gochiusapb"
+        ]
+    },
+    "WE47": {
+        "title": "プレミアムブースター リコリス・リコイル",
+        "slugs": [
+            "lrcpb"
+        ]
+    },
+    "WE48": {
+        "title": "プレミアムブースター 魔法少女リリカルなのは 20th Anniversary",
+        "slugs": [
+            "nspb"
+        ]
+    },
+    "WE49": {
+        "title": "プレミアムブースター BanG Dream! 10th Anniversary!",
+        "slugs": [
+            "bdpb3.0"
+        ]
+    },
+    "WE50": {
+        "title": "プレミアムブースター Key 25th Anniversary",
+        "slugs": [
+            "keypb"
+        ]
+    },
+    "WE51": {
+        "title": "プレミアムブースター アイドルマスター シンデレラガールズ",
+        "slugs": [
+            "imcpb"
+        ]
+    },
+    "WE52": {
+        "title": "VIRTUAL GIRL @ WORLD’S END",
+        "slugs": [
+            "vrgext"
+        ]
+    },
+    "WP01": {
+        "title": "パワーアップセット CLANNAD",
+        "slugs": [
+            "clpset"
+        ]
+    },
+    "WP02": {
+        "title": "パワーアップセット 涼宮ハルヒの憂鬱",
+        "slugs": [
+            "shpset"
+        ]
+    },
+    "WP03": {
+        "title": "パワーアップセット とある科学の超電磁砲S",
+        "slugs": [
+            "irspset"
+        ]
+    },
+    "WS01": {
+        "title": "カードゲームしよ子 アルティメットスターター",
+        "slugs": [
+            "siyoko"
+        ]
+    },
+    "WS02": {
+        "title": "電撃文庫",
+        "slugs": [
+            "dengeki"
+        ]
+    }
+}

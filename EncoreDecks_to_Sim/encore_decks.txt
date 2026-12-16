@@ -1,24 +1,27 @@
-I-No/Sol
+Clannad
 Characters 
-GGST/SX06-059	4	I-No: Crushing Power
-GGST/SX06-082	2	Faust: Nutty Doctor
-GGST/SX06-058	2	Axl: Time Manipulator
-GGST/SX06-091	4	Happy Chaos: Tome of Origin
-GGST/SX06-063	1	Baiken & Delilah: Together
-GGST/SX06-094	1	Happy Chaos: Restorer of Humanity
-GGST/SX06-T05	4	Sol: Bounty Hunter
-GGST/SX06-T15	4	Asuka: Gear Maker
-GGST/SX06-003	2	May: First Mate of Jellyfish Pirates
-GGST/SX06-011	4	Goldlewis: Coffin Wielder
-GGST/SX06-035	2	Millia: Impending Doom
-GGST/SX06-051	3	I-No: Time Travelling Musician
-GGST/SX06-055	2	Baiken: Samurai Slasher
-GGST/SX06-061	1	Sol: Prototype Gear
-GGST/SX06-069	2	Axl: Disaster Relief
-GGST/SX06-T04	2	Jack-O' & Aria: Between Existences
+Kcl/W102-002	4	春の光の中で 渚
+Kcl/W102-008	1	海産性の違い 風子
+Kcl/W78-011	3	ひたむきな少女 渚
+Kcl/W102-007	2	本当の気持ち 杏
+Kcl/W78-034	1	子供たちの先生 早苗
+Kcl/W78-102	1	クラスの委員長 椋
+Kcl/W78-003	4	始まりの季節 渚
+CL/WP01-04	2	共に歩む道程 渚だんご大家族 汐＆渚
+Kcl/W78-019	2	二人の子供 汐
+CL/WE07-35	1	伝説のヒトデ使い風子
+Kcl/W78-113	1	ヴァイオリン発表会 ことみ
+CL/WP01-03	4	共に歩む道程 渚
+Kcl/W102-004	1	奇跡のカタチ 渚＆朋也
+Kcl/W102-014	3	違うだんご 渚
+Kcl/W78-017	2	ウェイトレス 渚
+CL/WE07-24	3	終わった世界の少女
+Girl From The Ended World
+Kcl/W78-029	2	幸せな時間 朋也
+Kcl/W78-070	1	ボタンとの出会い 杏
+Kcl/W78-106	1	星占い 椋
 Events 
-GGST/SX06-076	1	Removing the Corruption
-GGST/SX06-075	1	Outrage MK.II
+Kcl/W102-027	3	サンマパン
 Climaxes 
-GGST/SX06-080	4	Freedom
-GGST/SX06-T11	4	Overdrive: Dragon Install
+Kcl/W78-039	4	桜舞い散る坂道
+Kcl/W102-029	4	願いの叶う場所
