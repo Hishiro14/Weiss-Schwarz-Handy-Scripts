@@ -10,6 +10,7 @@ Réponds en français. Le code, les commentaires et les commits sont en anglais.
 | `Decklog_to_Sim_export/` | Deck Decklog (JP ou EN) -> decklist du simulateur. Utilise Playwright, pose ses questions dans le terminal |
 | `EncoreDecks_to_Sim/` | Export Encore Decks -> decklist du simulateur. À lancer depuis la racine du repo |
 | `Deck_Pricer_YYT/` | Decklist du simulateur -> prix Yuyutei |
+| `Discord_Bot/` | Bot Discord : `/prix` ouvre une fenêtre où coller une decklist, puis répond avec les prix Yuyutei |
 | `Set_Parser/` | Liste des sets et lien entre codes de sets et pages Yuyutei |
 
 Une decklist du simulateur contient un code de carte par ligne. Les doublons donnent la quantité.
@@ -21,6 +22,10 @@ Dépendances : `pip install requests beautifulsoup4 openpyxl rapidfuzz`
 ```powershell
 # Chiffrer un deck : coller la liste dans Deck_Pricer_YYT/decklist_to_price.txt
 python Deck_Pricer_YYT/deck_pricer.py
+
+# Lancer le bot Discord (token dans Discord_Bot/.env, voir .env.example)
+pip install -r Discord_Bot/requirements.txt
+python Discord_Bot/bot.py
 
 # Quand de nouveaux sets sortent, dans cet ordre
 python Set_Parser/update_set_list.py
@@ -51,8 +56,14 @@ python Set_Parser/generate_mapping.py
 - Une carte introuvable reste dans l'export en `NOT FOUND`, hors du total, sans arrêter le script.
 - Le fichier à ouvrir est `deck_prices.xlsx`. Pas de formule `HYPERLINK` dans le CSV : elle dépend de la langue d'Excel et de Google Sheets.
 
+**Bot Discord**
+- Le bot réutilise les fonctions de `deck_pricer.py` : la logique de prix reste dans ce fichier.
+- Les pages Yuyutei sont gardées 6 h en mémoire, et un seul deck est calculé à la fois, pour limiter les requêtes.
+- Une page en échec ou vide n'est pas gardée en cache, et le message signale que le total est incomplet.
+
 ## À savoir
 
+- Le token Discord ne va que dans `Discord_Bot/.env`, ignoré par Git. Ne jamais l'afficher ni le committer.
 - Garder `Set_Parser/cache/` versionné : il évite de rouvrir plus de 400 pages Yuyutei.
 - Garder les pauses entre les requêtes vers Yuyutei et les sites officiels.
 - Fermer les fichiers Excel avant de lancer un script qui les écrit.

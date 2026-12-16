@@ -45,17 +45,24 @@ def clean_price(price_text):
     return int(numbers)
 
 
-def load_decklist(filepath):
+def parse_decklist(text):
     """
-    Load decklist and count quantities
+    Count the quantity of each card, from a text with one card code per line
     """
-    with open(filepath, "r", encoding="utf-8") as f:
-        lines = [line.strip() for line in f.readlines()]
+    lines = [line.strip() for line in text.splitlines()]
 
     # Remove empty lines
     lines = [line for line in lines if line]
 
     return Counter(lines)
+
+
+def load_decklist(filepath):
+    """
+    Load decklist and count quantities
+    """
+    with open(filepath, "r", encoding="utf-8") as f:
+        return parse_decklist(f.read())
 
 
 # ============================================
@@ -201,6 +208,75 @@ def extract_set_codes(deck_counter):
 
     return sorted(set_codes)
 
+
+# ============================================
+# PRICING
+# ============================================
+
+def build_price_map(deck_counter, set_mapping, fetch=fetch_price_map):
+    """
+    Fetch the Yuyutei pages needed for a deck.
+
+    fetch can be replaced, to keep the pages in a cache for example.
+
+    Returns the price map, and the set codes with a page that failed: their
+    missing cards may exist on Yuyutei.
+    """
+
+    price_map = {}
+    fetched = set()
+    failed_sets = []
+
+    for set_code in extract_set_codes(deck_counter):
+
+        if set_code not in set_mapping:
+
+            print(f"[ERROR] Unknown set: {set_code}")
+            continue
+
+        set_cards = [c for c in deck_counter if f"/{set_code}-" in c]
+
+        # A set can be split over several pages (booster, trial deck...)
+        for slug in set_mapping[set_code]["slugs"]:
+
+            if slug in fetched or all(c in price_map for c in set_cards):
+                continue
+
+            fetched.add(slug)
+
+            print(f"Fetching {set_code} ({slug})...")
+
+            try:
+
+                current_prices = fetch(slug)
+
+                # Merge into global price map
+                for card_code, card_data in current_prices.items():
+                    price_map.setdefault(card_code, card_data)
+
+                print(f"  -> {len(current_prices)} cards")
+
+            except Exception as e:
+
+                print(f"  -> ERROR: {e}")
+
+                if set_code not in failed_sets:
+                    failed_sets.append(set_code)
+
+    return price_map, failed_sets
+
+
+def compute_total(deck_counter, price_map):
+    """
+    Total price of the deck, without the cards that were not found
+    """
+
+    return sum(
+        price_map[card_code]["price"] * quantity
+        for card_code, quantity in deck_counter.items()
+        if card_code in price_map
+    )
+
 # ============================================
 # EXPORT
 # ============================================
@@ -277,6 +353,7 @@ def export_csv(deck_counter, price_map, output_file):
 def export_xlsx(deck_counter, price_map, total, output_file):
     """
     Export deck valuation to Excel, with links on the card names.
+    output_file is a path, or a file object opened in binary mode.
 
     These are real links, not HYPERLINK formulas: formulas depend on the
     language of Excel / Google Sheets.
@@ -370,41 +447,7 @@ def main():
     print(f"Detected expansions: {', '.join(set_codes)}")
     print()
 
-    price_map = {}
-    fetched = set()
-
-    for set_code in set_codes:
-
-        if set_code not in set_mapping:
-
-            print(f"[ERROR] Unknown set: {set_code}")
-            continue
-
-        set_cards = [c for c in deck_counter if f"/{set_code}-" in c]
-
-        # A set can be split over several pages (booster, trial deck...)
-        for slug in set_mapping[set_code]["slugs"]:
-
-            if slug in fetched or all(c in price_map for c in set_cards):
-                continue
-
-            fetched.add(slug)
-
-            print(f"Fetching {set_code} ({slug})...")
-
-            try:
-
-                current_prices = fetch_price_map(slug)
-
-                # Merge into global price map
-                for card_code, card_data in current_prices.items():
-                    price_map.setdefault(card_code, card_data)
-
-                print(f"  -> {len(current_prices)} cards")
-
-            except Exception as e:
-
-                print(f"  -> ERROR: {e}")
+    price_map, _ = build_price_map(deck_counter, set_mapping)
 
     print()
     print(f"Fetched {len(price_map)} unique card prices.")

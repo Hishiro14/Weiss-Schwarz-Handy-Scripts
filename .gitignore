@@ -1,0 +1,6 @@
+# Secrets (Discord bot token)
+.env
+
+# Python
+__pycache__/
+.venv/
